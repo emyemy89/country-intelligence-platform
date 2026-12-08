@@ -27,7 +27,6 @@ def test_fetch_countries(monkeypatch):
             "capitalInfo": {},
         },
     ]
-
     class MockResponse:
         def raise_for_status(self):
             pass
