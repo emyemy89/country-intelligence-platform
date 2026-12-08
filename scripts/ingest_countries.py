@@ -1,3 +1,4 @@
+"""Script that runs ingestion/rest_countries and saves the data to data/raw"""
 from pathlib import Path
 
 from country_intelligence_platform.ingestion.rest_countries import fetch_countries
