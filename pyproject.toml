@@ -8,6 +8,9 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "dagster>=1.13.32",
+    "dagster-dg-cli>=1.13.32",
+    "dagster-webserver>=1.13.32",
     "httpx>=0.29.0",
     "pandas>=3.1.2",
     "pydantic>=2.14.4",
