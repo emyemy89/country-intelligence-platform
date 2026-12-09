@@ -1,0 +1,12 @@
+"""Dagster definitions for the country intelligence project.
+Use it with command:
+uv run dagster dev -m country_intelligence_platform.orchestration.definitions
+"""
+
+import dagster as dg
+
+from country_intelligence_platform.orchestration.assets import countries_raw
+
+defs = dg.Definitions(
+    assets=[countries_raw,]
+)
