@@ -12,6 +12,7 @@ from country_intelligence_platform.ingestion.world_bank import fetch_price_level
 from country_intelligence_platform.ingestion.big_mac import fetch_big_mac_index
 
 from country_intelligence_platform.processing.countries import process_countries
+from country_intelligence_platform.processing.countries import process_advisories
 
 
 def get_project_root() -> Path:
@@ -123,14 +124,11 @@ def big_mac_raw() -> dg.MaterializeResult:
 @dg.asset
 def countries_processed(countries_raw: None) -> dg.MaterializeResult:
     """Clean and standardize raw country metadata."""
-
     project_root = get_project_root()
     raw_file = project_root / "data" / "raw" / "countries.csv"
     output_file = (project_root / "data" / "processed" / "countries_processed.csv")
-
     countries = pd.read_csv(raw_file)
     processed = process_countries(countries)
-
     output_file.parent.mkdir(parents=True, exist_ok=True)
     processed.to_csv(output_file, index=False)
 
@@ -142,3 +140,27 @@ def countries_processed(countries_raw: None) -> dg.MaterializeResult:
             "output_file": str(output_file),
         }
     )
+
+
+@dg.asset(deps=[country_advisories_raw, countries_processed])
+def advisories_processed() -> dg.MaterializeResult:
+    """Map travel advisories to ISO-3 country codes."""
+    project_root = get_project_root()
+    raw_dir = project_root / "data" / "raw"
+    processed_dir = project_root / "data" / "processed"
+    advisories = pd.read_csv(raw_dir / "travel_advisories.csv")
+    countries = pd.read_csv(processed_dir / "countries_processed.csv")
+    processed = process_advisories(advisories, countries)
+    output_file = processed_dir / "advisories_processed.csv"
+    output_file.parent.mkdir(parents=True, exist_ok=True)
+    processed.to_csv(output_file, index=False)
+
+    return dg.MaterializeResult(
+        metadata={
+            "rows": len(processed),
+            "matched_records": int(processed["country_code"].notna().sum()),
+            "unmatched_records": int(processed["country_code"].isna().sum()),
+            "output_file": str(output_file),
+        }
+    )
+
