@@ -11,6 +11,8 @@ from country_intelligence_platform.ingestion.travel_advisories import fetch_trav
 from country_intelligence_platform.ingestion.world_bank import fetch_price_levels
 from country_intelligence_platform.ingestion.big_mac import fetch_big_mac_index
 
+from country_intelligence_platform.processing.countries import process_countries
+
 
 def get_project_root() -> Path:
     return Path(__file__).resolve().parents[3]
@@ -53,9 +55,7 @@ def weather_raw() -> dg.MaterializeResult:
     raw_dir = get_project_root() / "data" / "raw"
     countries_file = raw_dir / "countries.csv"
     output_file = raw_dir / "country_weather.csv"
-
     countries = pd.read_csv(countries_file)
-
     # Resume from countries already saved in a previous run.
     if output_file.exists():
         existing = pd.read_csv(output_file)
@@ -81,12 +81,7 @@ def weather_raw() -> dg.MaterializeResult:
         weather["country_code"] = country_code
         weather["country_name"] = country["name"]
         # Save after each country so completed work survives interruptions.
-        weather.to_csv(
-            output_file,
-            mode="a",
-            header=not output_file.exists(),
-            index=False,
-        )
+        weather.to_csv(output_file, mode="a", header=not output_file.exists(), index=False,)
 
         completed.add(country_code)
     final_data = pd.read_csv(output_file) if output_file.exists() else pd.DataFrame()
@@ -119,3 +114,31 @@ def big_mac_raw() -> dg.MaterializeResult:
     """Fetch the Economist Big Mac Index dataset."""
     data = fetch_big_mac_index()
     return save_raw_data(data, "big_mac_index.csv")
+
+
+
+
+### PROCESSED
+
+@dg.asset
+def countries_processed(countries_raw: None) -> dg.MaterializeResult:
+    """Clean and standardize raw country metadata."""
+
+    project_root = get_project_root()
+    raw_file = project_root / "data" / "raw" / "countries.csv"
+    output_file = (project_root / "data" / "processed" / "countries_processed.csv")
+
+    countries = pd.read_csv(raw_file)
+    processed = process_countries(countries)
+
+    output_file.parent.mkdir(parents=True, exist_ok=True)
+    processed.to_csv(output_file, index=False)
+
+    return dg.MaterializeResult(
+        metadata={
+            "rows": len(processed),
+            "unique_country_codes": int(processed["country_code"].nunique()),
+            "missing_country_codes": int(processed["country_code"].isna().sum()),
+            "output_file": str(output_file),
+        }
+    )

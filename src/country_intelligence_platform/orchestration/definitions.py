@@ -8,10 +8,12 @@ import dagster as dg
 from country_intelligence_platform.orchestration.assets import (
     countries_raw, weather_raw,
     country_advisories_raw, world_bank_raw, big_mac_raw,
+    countries_processed,
 )
 
 defs = dg.Definitions(
     assets=[
         countries_raw, weather_raw,
         country_advisories_raw, world_bank_raw, big_mac_raw,
+        countries_processed,
     ])

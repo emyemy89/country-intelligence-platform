@@ -1,0 +1,252 @@
+country_code,name,capital,region,population,area,latitude,longitude,borders
+,Abkhazia,Sukhumi,Asia,244236,8665.0,43.0,41.0,"['GEO', 'RUS']"
+AFG,Afghanistan,Kabul,Asia,43844000,652230.0,33.0,65.0,"['IRN', 'PAK', 'TKM', 'UZB', 'TJK', 'CHN']"
+ALB,Albania,Tirana,Europe,2335930,28748.0,41.0,20.0,"['MNE', 'GRC', 'MKD', 'UNK']"
+DZA,Algeria,Algiers,Africa,47400000,2381741.0,28.0,3.0,"['TUN', 'LBY', 'NER', 'ESH', 'MRT', 'MLI', 'MAR']"
+ASM,American Samoa,Pago Pago,Oceania,43268,199.0,-14.33333333,-170.0,[]
+AND,Andorra,Andorra la Vella,Europe,90271,468.0,42.5,1.5,"['FRA', 'ESP']"
+AGO,Angola,Luanda,Africa,38778554,1246700.0,-12.5,18.5,"['COG', 'COD', 'ZMB', 'NAM']"
+AIA,Anguilla,The Valley,Americas,16010,91.0,18.25,-63.16666666,[]
+ATA,Antarctica,,Antarctic,1300,14000000.0,-90.0,0.0,[]
+ATG,Antigua and Barbuda,Saint John's,Americas,106365,442.0,17.05,-61.8,[]
+ARG,Argentina,Buenos Aires,Americas,46466688,2780400.0,-34.0,-64.0,"['BOL', 'BRA', 'CHL', 'PRY', 'URY']"
+ARM,Armenia,Yerevan,Asia,3103900,29743.0,40.0,45.0,"['AZE', 'GEO', 'IRN', 'TUR']"
+ABW,Aruba,Oranjestad,Americas,110625,180.0,12.5,-69.96666666,[]
+AUS,Australia,Canberra,Oceania,27921150,7692024.0,-27.0,133.0,[]
+AUT,Austria,Vienna,Europe,9228795,83871.0,47.33333333,13.33333333,"['CZE', 'DEU', 'HUN', 'ITA', 'LIE', 'SVK', 'SVN', 'CHE']"
+AZE,Azerbaijan,Baku,Asia,10273450,86600.0,40.5,47.5,"['ARM', 'GEO', 'IRN', 'RUS', 'TUR']"
+BHS,Bahamas,Nassau,Americas,398165,13943.0,25.0343,-77.3963,[]
+BHR,Bahrain,Manama,Asia,1603260,765.0,26.0,50.55,[]
+BGD,Bangladesh,Dhaka,Asia,169828911,147570.0,24.0,90.0,"['MMR', 'IND']"
+BRB,Barbados,Bridgetown,Americas,261692,430.0,13.16666666,-59.53333333,[]
+BLR,Belarus,Minsk,Europe,9056080,207600.0,53.0,28.0,"['LVA', 'LTU', 'POL', 'RUS', 'UKR']"
+BEL,Belgium,Brussels,Europe,11956868,30528.0,50.83333333,4.0,"['FRA', 'DEU', 'LUX', 'NLD']"
+BLZ,Belize,Belmopan,Americas,418982,22966.0,17.25,-88.75,"['GTM', 'MEX']"
+BEN,Benin,Porto-Novo,Africa,13551992,112622.0,9.5,2.25,"['BFA', 'NER', 'NGA', 'TGO']"
+BMU,Bermuda,Hamilton,Americas,64055,54.0,32.33333333,-64.75,[]
+BTN,Bhutan,Thimphu,Asia,790718,38394.0,27.5,90.5,"['CHN', 'IND']"
+BOL,Bolivia,Sucre,Americas,11365333,1098581.0,-17.0,-65.0,"['ARG', 'BRA', 'CHL', 'PRY', 'PER']"
+BIH,Bosnia and Herzegovina,Sarajevo,Europe,3402000,51209.0,44.0,18.0,"['HRV', 'MNE', 'SRB']"
+BWA,Botswana,Gaborone,Africa,2515633,582000.0,-22.0,24.0,"['NAM', 'ZAF', 'ZMB', 'ZWE']"
+BVT,Bouvet Island,,Antarctic,0,49.0,-54.4208,3.3464,[]
+BRA,Brazil,Brasília,Americas,214211951,8515767.0,-10.0,-55.0,"['ARG', 'BOL', 'COL', 'GUF', 'GUY', 'PRY', 'PER', 'SUR', 'URY', 'VEN']"
+IOT,British Indian Ocean Territory,Diego Garcia,Africa,2000,60.0,-6.0,71.5,[]
+VGB,British Virgin Islands,Road Town,Americas,38984,151.0,18.431383,-64.62305,[]
+BRN,Brunei,Bandar Seri Begawan,Asia,458600,5765.0,4.5,114.66666666,['MYS']
+BGR,Bulgaria,Sofia,Europe,6423207,110879.0,43.0,25.0,"['GRC', 'MKD', 'ROU', 'SRB', 'TUR']"
+BFA,Burkina Faso,Ouagadougou,Africa,22489126,272967.0,13.0,-2.0,"['BEN', 'CIV', 'GHA', 'MLI', 'NER', 'TGO']"
+BDI,Burundi,Gitega,Africa,12332788,27834.0,-3.5,30.0,"['COD', 'RWA', 'TZA']"
+CPV,Cabo Verde,Praia,Africa,491233,4033.0,16.5388,-23.0418,[]
+KHM,Cambodia,Phnom Penh,Asia,17816143,181035.0,13.0,105.0,"['LAO', 'THA', 'VNM']"
+CMR,Cameroon,Yaoundé,Africa,29442327,475442.0,6.0,12.0,"['CAF', 'TCD', 'COG', 'GNQ', 'GAB', 'NGA']"
+CAN,Canada,Ottawa,Americas,41798407,9984670.0,60.0,-95.0,['USA']
+BES,Caribbean Netherlands,Kralendijk,Americas,31980,328.0,12.18,-68.25,[]
+CYM,Cayman Islands,George Town,Americas,90577,264.0,19.3133,-81.2546,[]
+CAF,Central African Republic,Bangui,Africa,5513282,622984.0,7.0,21.0,"['CMR', 'TCD', 'COD', 'COG', 'SSD', 'SDN']"
+TCD,Chad,N'Djamena,Africa,20031602,1284000.0,15.0,19.0,"['CMR', 'CAF', 'LBY', 'NER', 'NGA', 'SDN']"
+CHL,Chile,Santiago,Americas,20150948,756102.0,-30.0,-71.0,"['ARG', 'BOL', 'PER']"
+CHN,China,Beijing,Asia,1404890000,9706961.0,35.0,105.0,"['AFG', 'BTN', 'MMR', 'HKG', 'IND', 'KAZ', 'NPL', 'PRK', 'KGZ', 'LAO', 'MAC', 'MNG', 'PAK', 'RUS', 'TJK', 'VNM']"
+CXR,Christmas Island,Flying Fish Cove,Oceania,1692,135.0,-10.5,105.66666666,[]
+CCK,Cocos (Keeling) Islands,West Island,Oceania,593,14.0,-12.1642,96.871,[]
+COL,Colombia,Bogotá,Americas,53399171,1141748.0,4.0,-72.0,"['BRA', 'ECU', 'PAN', 'PER', 'VEN']"
+COM,Comoros,Moroni,Africa,944388,1862.0,-12.16666666,44.25,[]
+COG,Congo,Brazzaville,Africa,6332961,342000.0,-1.0,15.0,"['AGO', 'CMR', 'CAF', 'COD', 'GAB']"
+COK,Cook Islands,Avarua,Oceania,15040,236.0,-21.23333333,-159.76666666,[]
+CRI,Costa Rica,San José,Americas,5160700,51100.0,10.0,-84.0,"['NIC', 'PAN']"
+HRV,Croatia,Zagreb,Europe,3874993,56594.0,45.16666666,15.5,"['BIH', 'HUN', 'MNE', 'SRB', 'SVN']"
+CUB,Cuba,Havana,Americas,9434593,109884.0,21.5,-80.0,[]
+CUW,Curaçao,Willemstad,Americas,155826,444.0,12.116667,-68.933333,[]
+CYP,Cyprus,Nicosia,Europe,996600,9251.0,35.0,33.0,[]
+CZE,Czechia,Prague,Europe,10903655,78865.0,49.75,15.5,"['AUT', 'DEU', 'POL', 'SVK']"
+COD,DRC,Kinshasa,Africa,116452000,2344858.0,0.0,25.0,"['AGO', 'BDI', 'CAF', 'COG', 'RWA', 'SSD', 'TZA', 'UGA', 'ZMB']"
+DNK,Denmark,Copenhagen,Europe,6044001,43094.0,56.0,10.0,['DEU']
+DJI,Djibouti,Djibouti,Africa,1066809,23200.0,11.5,43.0,"['ERI', 'ETH', 'SOM']"
+DMA,Dominica,Roseau,Americas,65390,751.0,15.41666666,-61.33333333,[]
+DOM,Dominican Republic,Santo Domingo,Americas,11532151,48671.0,19.0,-70.66666666,['HTI']
+ECU,Ecuador,Quito,Americas,18135478,276841.0,-2.0,-77.5,"['COL', 'PER']"
+EGY,Egypt,Cairo,Africa,108613296,1002450.0,27.0,30.0,"['ISR', 'LBY', 'PSE', 'SDN']"
+SLV,El Salvador,San Salvador,Americas,6029976,21041.0,13.83333333,-88.91666666,"['GTM', 'HND']"
+GNQ,Equatorial Guinea,Malabo,Africa,1795834,28051.0,2.0,10.0,"['CMR', 'GAB']"
+ERI,Eritrea,Asmara,Africa,3682669,117600.0,15.0,39.0,"['DJI', 'ETH', 'SDN']"
+EST,Estonia,Tallinn,Europe,1360745,45227.0,59.0,26.0,"['LVA', 'RUS']"
+SWZ,Eswatini,Mbabane,Africa,1235549,17364.0,-26.5,31.5,"['MOZ', 'ZAF']"
+ETH,Ethiopia,Addis Ababa,Africa,111652998,1104300.0,8.0,38.0,"['DJI', 'ERI', 'KEN', 'SOM', 'SSD', 'SDN']"
+FLK,Falkland Islands,Stanley,Americas,3662,12173.0,-51.75,-59.0,[]
+FRO,Faroe Islands,Tórshavn,Europe,55466,1393.0,62.0,-7.0,[]
+FJI,Fiji,Suva,Oceania,902623,18272.0,-17.7134,178.065,[]
+FIN,Finland,Helsinki,Europe,5664010,338424.0,64.0,26.0,"['NOR', 'SWE', 'RUS']"
+FRA,France,Paris,Europe,69081996,551695.0,46.0,2.0,"['AND', 'BEL', 'DEU', 'ITA', 'LUX', 'MCO', 'ESP', 'CHE']"
+GUF,French Guiana,Cayenne,Americas,254541,83534.0,4.0,-53.0,"['BRA', 'SUR']"
+PYF,French Polynesia,Papeetē,Oceania,278786,4167.0,-17.6797,-149.4068,[]
+ATF,French Southern and Antarctic Lands,Port-aux-Français,Antarctic,400,7747.0,-49.25,69.167,[]
+GAB,Gabon,Libreville,Africa,2469296,267668.0,-1.0,11.75,"['CMR', 'COG', 'GNQ']"
+GMB,Gambia,Banjul,Africa,2422712,10689.0,13.46666666,-16.56666666,['SEN']
+GEO,Georgia,Tbilisi,Asia,3657000,69700.0,42.0,43.5,"['ARM', 'AZE', 'RUS', 'TUR']"
+DEU,Germany,Berlin,Europe,83298787,357114.0,51.0,9.0,"['AUT', 'BEL', 'CZE', 'DNK', 'FRA', 'LUX', 'NLD', 'POL', 'CHE']"
+GHA,Ghana,Accra,Africa,34378768,238533.0,8.0,-2.0,"['BFA', 'CIV', 'TGO']"
+GIB,Gibraltar,Gibraltar,Europe,38196,6.0,36.13333333,-5.35,['ESP']
+GRC,Greece,Athens,Europe,10372335,131990.0,39.0,22.0,"['ALB', 'BGR', 'TUR', 'MKD']"
+GRL,Greenland,Nuuk,Americas,56945,2166086.0,72.0,-40.0,[]
+GRD,Grenada,St. George's,Americas,109021,344.0,12.11666666,-61.66666666,[]
+GLP,Guadeloupe,Basse-Terre,Americas,400132,1628.0,16.25,-61.583333,[]
+GUM,Guam,Hagåtña,Oceania,153836,549.0,13.46666666,144.78333333,[]
+GTM,Guatemala,Guatemala City,Americas,18406359,108889.0,15.5,-90.25,"['BLZ', 'SLV', 'HND', 'MEX']"
+GGY,Guernsey,St. Peter Port,Europe,64781,78.0,49.46666666,-2.58333333,[]
+GIN,Guinea,Conakry,Africa,17521167,245857.0,11.0,-10.0,"['CIV', 'GNB', 'LBR', 'MLI', 'SEN', 'SLE']"
+GNB,Guinea-Bissau,Bissau,Africa,1890252,36125.0,12.0,-15.0,"['GIN', 'SEN']"
+GUY,Guyana,Georgetown,Americas,956044,214969.0,5.0,-59.0,"['BRA', 'SUR', 'VEN']"
+HTI,Haiti,Port-au-Prince,Americas,11867032,27750.0,19.0,-72.41666666,['DOM']
+HMD,Heard Island and McDonald Islands,,Antarctic,0,412.0,-53.0818,73.5042,[]
+HND,Honduras,Tegucigalpa,Americas,10186738,112492.0,15.0,-86.5,"['GTM', 'SLV', 'NIC']"
+HKG,Hong Kong,City of Victoria,Asia,7498100,1104.0,22.267,114.188,['CHN']
+HUN,Hungary,Budapest,Europe,9488428,93028.0,47.0,20.0,"['AUT', 'HRV', 'ROU', 'SRB', 'SVK', 'SVN', 'UKR']"
+ISL,Iceland,Reykjavik,Europe,397710,103000.0,65.0,-18.0,[]
+IND,India,New Delhi,Asia,1429404000,3287590.0,20.0,77.0,"['BGD', 'BTN', 'MMR', 'CHN', 'NPL', 'PAK']"
+IDN,Indonesia,Jakarta,Asia,290125073,1904569.0,-5.0,120.0,"['TLS', 'MYS', 'PNG']"
+IRN,Iran,Tehran,Asia,87134000,1648195.0,32.0,53.0,"['AFG', 'ARM', 'AZE', 'IRQ', 'PAK', 'TUR', 'TKM']"
+IRQ,Iraq,Baghdad,Asia,46118793,438317.0,33.0,44.0,"['IRN', 'JOR', 'KWT', 'SAU', 'SYR', 'TUR']"
+IRL,Ireland,Dublin,Europe,5525600,70273.0,53.0,-8.0,['GBR']
+IMN,Isle of Man,Douglas,Europe,84975,572.0,54.25,-4.5,[]
+ISR,Israel,Jerusalem,Asia,10310300,20770.0,31.47,35.13,"['EGY', 'JOR', 'LBN', 'PSE', 'SYR']"
+ITA,Italy,Rome,Europe,58946570,301336.0,42.83333333,12.83333333,"['AUT', 'FRA', 'SMR', 'SVN', 'CHE', 'VAT']"
+CIV,Ivory Coast,Yamoussoukro,Africa,33293101,322463.0,8.0,-5.0,"['BFA', 'GHA', 'GIN', 'LBR', 'MLI']"
+JAM,Jamaica,Kingston,Americas,2774538,10991.0,18.25,-77.5,[]
+JPN,Japan,Tokyo,Asia,122430000,377930.0,36.0,138.0,[]
+JEY,Jersey,Saint Helier,Europe,104540,116.0,49.25,-2.16666666,[]
+JOR,Jordan,Amman,Asia,11937000,89342.0,31.0,36.0,"['IRQ', 'ISR', 'PSE', 'SAU', 'SYR']"
+KAZ,Kazakhstan,Astana,Asia,20633529,2724900.0,48.0196,66.9237,"['CHN', 'KGZ', 'RUS', 'TKM', 'UZB']"
+KEN,Kenya,Nairobi,Africa,54227015,580367.0,1.0,38.0,"['ETH', 'SOM', 'SSD', 'TZA', 'UGA']"
+KIR,Kiribati,South Tarawa,Oceania,120740,811.0,1.41666666,173.0,[]
+UNK,Kosovo,Pristina,Europe,1582322,10908.0,42.666667,21.166667,"['ALB', 'MKD', 'MNE', 'SRB']"
+KWT,Kuwait,Kuwait City,Asia,4691416,17818.0,29.5,45.75,"['IRQ', 'SAU']"
+KGZ,Kyrgyzstan,Bishkek,Asia,7404300,199951.0,41.0,75.0,"['CHN', 'KAZ', 'TJK', 'UZB']"
+LAO,Laos,Vientiane,Asia,7745000,236800.0,18.0,105.0,"['MMR', 'KHM', 'CHN', 'THA', 'VNM']"
+LVA,Latvia,Riga,Europe,1828600,64559.0,57.0,25.0,"['BLR', 'EST', 'LTU', 'RUS']"
+LBN,Lebanon,Beirut,Asia,5897467,10452.0,33.83333333,35.83333333,"['ISR', 'SYR']"
+LSO,Lesotho,Maseru,Africa,2116427,30355.0,-29.5,28.5,['ZAF']
+LBR,Liberia,Monrovia,Africa,5248621,111369.0,6.5,-9.5,"['GIN', 'CIV', 'SLE']"
+LBY,Libya,Tripoli,Africa,7539852,1759540.0,25.0,17.0,"['DZA', 'TCD', 'EGY', 'NER', 'SDN', 'TUN']"
+LIE,Liechtenstein,Vaduz,Europe,41228,160.0,47.26666666,9.53333333,"['AUT', 'CHE']"
+LTU,Lithuania,Vilnius,Europe,2890874,65300.0,56.0,24.0,"['BLR', 'LVA', 'POL', 'RUS']"
+LUX,Luxembourg,Luxembourg,Europe,690959,2586.0,49.75,6.16666666,"['BEL', 'FRA', 'DEU']"
+MAC,Macau,,Asia,688000,30.0,22.16666666,113.55,['CHN']
+MDG,Madagascar,Antananarivo,Africa,32658977,587041.0,-20.0,47.0,[]
+MWI,Malawi,Lilongwe,Africa,21201635,118484.0,-13.5,34.0,"['MOZ', 'TZA', 'ZMB']"
+MYS,Malaysia,Kuala Lumpur,Asia,34389400,330803.0,2.5,112.5,"['BRN', 'IDN', 'THA']"
+MDV,Maldives,Malé,Asia,515132,300.0,3.25,73.0,[]
+MLI,Mali,Bamako,Africa,23929000,1240192.0,17.0,-4.0,"['DZA', 'BFA', 'GIN', 'CIV', 'MRT', 'NER', 'SEN']"
+MLT,Malta,Valletta,Europe,588254,316.0,35.9375,14.3754,[]
+MHL,Marshall Islands,Majuro,Oceania,37548,181.0,9.0,168.0,[]
+MTQ,Martinique,Fort-de-France,Americas,378243,1128.0,14.666667,-61.0,[]
+MRT,Mauritania,Nouakchott,Africa,4927532,1030700.0,20.0,-12.0,"['DZA', 'MLI', 'SEN', 'ESH']"
+MUS,Mauritius,Port Louis,Africa,1240316,2040.0,-20.28333333,57.55,[]
+MYT,Mayotte,Mamoudzou,Africa,226915,374.0,-12.83333333,45.16666666,[]
+MEX,Mexico,Mexico City,Americas,131231919,1964375.0,23.0,-102.0,"['BLZ', 'GTM', 'USA']"
+FSM,Micronesia,Palikir,Oceania,75817,702.0,6.91666666,158.25,[]
+MDA,Moldova,Chișinău,Europe,2365600,33846.0,47.0,29.0,"['ROU', 'UKR']"
+MCO,Monaco,Monaco,Europe,38857,2.02,43.73333333,7.4,['FRA']
+MNG,Mongolia,Ulan Bator,Asia,3591120,1564110.0,46.0,105.0,"['CHN', 'RUS']"
+MNE,Montenegro,Podgorica,Europe,622902,13812.0,42.5,19.3,"['ALB', 'BIH', 'HRV', 'UNK', 'SRB']"
+MSR,Montserrat,Plymouth,Americas,4386,102.0,16.75,-62.2,[]
+MAR,Morocco,Rabat,Africa,37254695,446550.0,32.0,-5.0,"['DZA', 'ESH', 'ESP']"
+MOZ,Mozambique,Maputo,Africa,34958973,801590.0,-18.25,35.0,"['MWI', 'ZAF', 'SWZ', 'TZA', 'ZMB', 'ZWE']"
+MMR,Myanmar,Naypyidaw,Asia,51375327,676578.0,22.0,98.0,"['BGD', 'CHN', 'IND', 'LAO', 'THA']"
+NAM,Namibia,Windhoek,Africa,3022401,825615.0,-22.0,17.0,"['AGO', 'BWA', 'ZAF', 'ZMB']"
+NRU,Naoero,Yaren,Oceania,11680,21.0,-0.53333333,166.91666666,[]
+NPL,Nepal,Kathmandu,Asia,30034040,147181.0,28.0,84.0,"['CHN', 'IND']"
+NLD,Netherlands,Amsterdam,Europe,18192693,41850.0,52.5,5.75,"['BEL', 'DEU']"
+NCL,New Caledonia,Nouméa,Oceania,264596,18575.0,-21.5,165.5,[]
+NZL,New Zealand,Wellington,Oceania,4993923,270467.0,-41.0,174.0,[]
+NIC,Nicaragua,Managua,Americas,6874748,130373.0,13.0,-85.0,"['CRI', 'HND']"
+NER,Niger,Niamey,Africa,27522750,1267000.0,16.0,8.0,"['DZA', 'BEN', 'BFA', 'TCD', 'LBY', 'MLI', 'NGA']"
+NGA,Nigeria,Abuja,Africa,223800000,923768.0,10.0,8.0,"['BEN', 'CMR', 'TCD', 'NER']"
+NIU,Niue,Alofi,Oceania,1681,260.0,-19.03333333,-169.86666666,[]
+NFK,Norfolk Island,Kingston,Oceania,2188,36.0,-29.03333333,167.95,[]
+PRK,North Korea,Pyongyang,Asia,25950000,120538.0,40.0,127.0,"['CHN', 'KOR', 'RUS']"
+MKD,North Macedonia,Skopje,Europe,1836713,25713.0,41.83333333,22.0,"['ALB', 'BGR', 'GRC', 'UNK', 'SRB']"
+MNP,Northern Mariana Islands,Saipan,Oceania,46078,464.0,15.2,145.75,[]
+NOR,Norway,Oslo,Europe,5646598,323802.0,62.0,10.0,"['FIN', 'SWE', 'RUS']"
+OMN,Oman,Muscat,Asia,5454352,309500.0,21.0,57.0,"['SAU', 'ARE', 'YEM']"
+PAK,Pakistan,Islamabad,Asia,241499431,881912.0,30.0,70.0,"['AFG', 'CHN', 'IND', 'IRN']"
+PLW,Palau,Ngerulmud,Oceania,16733,459.0,7.5,134.5,[]
+PSE,Palestine,Ramallah,Asia,5557096,6220.0,31.9,35.2,"['ISR', 'EGY', 'JOR']"
+PAN,Panama,Panama City,Americas,4064780,75417.0,9.0,-80.0,"['COL', 'CRI']"
+PNG,Papua New Guinea,Port Moresby,Oceania,11781559,462840.0,-6.0,147.0,['IDN']
+PRY,Paraguay,Asunción,Americas,6109644,406752.0,-23.0,-58.0,"['ARG', 'BOL', 'BRA']"
+PER,Peru,Lima,Americas,34157732,1285216.0,-10.0,-76.0,"['BOL', 'BRA', 'CHL', 'COL', 'ECU']"
+PHL,Philippines,Manila,Asia,114849400,342353.0,13.0,122.0,[]
+PCN,Pitcairn Islands,Adamstown,Oceania,35,47.0,-25.06666666,-130.1,[]
+POL,Poland,Warsaw,Europe,37212000,312679.0,52.0,20.0,"['BLR', 'CZE', 'DEU', 'LTU', 'RUS', 'SVK', 'UKR']"
+PRT,Portugal,Lisbon,Europe,11424031,92090.0,39.5,-8.0,['ESP']
+PRI,Puerto Rico,San Juan,Americas,3184195,8870.0,18.25,-66.5,[]
+QAT,Qatar,Doha,Asia,3370611,11586.0,25.5,51.25,['SAU']
+ROU,Romania,Bucharest,Europe,19041322,238391.0,46.0,25.0,"['BGR', 'HUN', 'MDA', 'SRB', 'UKR']"
+RUS,Russia,Moscow,Europe,146028325,17098242.0,60.0,100.0,"['AZE', 'BLR', 'CHN', 'EST', 'FIN', 'GEO', 'KAZ', 'PRK', 'LVA', 'LTU', 'MNG', 'NOR', 'POL', 'UKR']"
+RWA,Rwanda,Kigali,Africa,14418145,26338.0,-2.0,30.0,"['BDI', 'COD', 'TZA', 'UGA']"
+REU,Réunion,Saint-Denis,Africa,840974,2511.0,-21.15,55.5,[]
+BLM,Saint Barthélemy,Gustavia,Americas,4255,21.0,18.5,-63.41666666,[]
+SHN,"Saint Helena, Ascension and Tristan da Cunha",Jamestown,Africa,53192,394.0,-15.95,-5.72,[]
+KNA,Saint Kitts and Nevis,Basseterre,Americas,54338,261.0,17.33333333,-62.75,[]
+LCA,Saint Lucia,Castries,Americas,184100,616.0,13.88333333,-60.96666666,[]
+MAF,Saint Martin,Marigot,Americas,38659,53.0,18.0708,-63.0501,['SXM']
+SPM,Saint Pierre and Miquelon,Saint-Pierre,Americas,5790,242.0,46.83333333,-56.33333333,[]
+VCT,Saint Vincent and the Grenadines,Kingstown,Americas,109296,389.0,13.25,-61.2,[]
+WSM,Samoa,Apia,Oceania,205557,2842.0,-13.58333333,-172.33333333,[]
+SMR,San Marino,City of San Marino,Europe,33605,61.0,43.76666666,12.41666666,['ITA']
+SAU,Saudi Arabia,Riyadh,Asia,35325004,2149690.0,25.0,45.0,"['IRQ', 'JOR', 'KWT', 'OMN', 'QAT', 'ARE', 'YEM']"
+SEN,Senegal,Dakar,Africa,19575061,196722.0,14.0,-14.0,"['GMB', 'GIN', 'GNB', 'MLI', 'MRT']"
+SRB,Serbia,Belgrade,Europe,6532019,88361.0,44.0,21.0,"['BIH', 'BGR', 'HRV', 'HUN', 'UNK', 'MKD', 'MNE', 'ROU']"
+SYC,Seychelles,Victoria,Africa,123565,452.0,-4.58333333,55.66666666,[]
+SLE,Sierra Leone,Freetown,Africa,8460512,71740.0,8.5,-11.5,"['GIN', 'LBR']"
+SGP,Singapore,Singapore,Asia,6208500,710.0,1.36666666,103.8,[]
+SXM,Sint Maarten,Philipsburg,Americas,58477,34.0,18.033333,-63.05,['MAF']
+SVK,Slovakia,Bratislava,Europe,5403009,49037.0,48.66666666,19.5,"['AUT', 'CZE', 'HUN', 'POL', 'UKR']"
+SVN,Slovenia,Ljubljana,Europe,2138751,20273.0,46.11666666,14.81666666,"['AUT', 'HRV', 'ITA', 'HUN']"
+SLB,Solomon Islands,Honiara,Oceania,828857,28896.0,-8.0,159.0,[]
+SOM,Somalia,Mogadishu,Africa,20305907,637657.0,10.0,49.0,"['DJI', 'ETH', 'KEN']"
+ZAF,South Africa,Pretoria,Africa,63015904,1221037.0,-29.0,24.0,"['BWA', 'LSO', 'MOZ', 'NAM', 'SWZ', 'ZWE']"
+SGS,South Georgia,King Edward Point,Antarctic,20,3903.0,-54.5,-37.0,[]
+KOR,South Korea,Seoul,Asia,51106229,100210.0,37.0,127.5,['PRK']
+SSD,South Sudan,Juba,Africa,12703714,619745.0,7.0,30.0,"['CAF', 'COD', 'ETH', 'KEN', 'SDN', 'UGA']"
+ESP,Spain,Madrid,Europe,49935642,505992.0,40.0,-4.0,"['AND', 'FRA', 'GIB', 'PRT', 'MAR']"
+LKA,Sri Lanka,Sri Jayawardenepura Kotte,Asia,21756000,65610.0,7.0,81.0,[]
+SDN,Sudan,Khartoum,Africa,53282719,1886068.0,15.0,30.0,"['CAF', 'TCD', 'EGY', 'ERI', 'ETH', 'LBY', 'SSD']"
+SUR,Suriname,Paramaribo,Americas,616500,163820.0,4.0,-56.0,"['BRA', 'GUF', 'GUY']"
+SJM,Svalbard and Jan Mayen,Longyearbyen,Europe,2562,61399.0,78.0,20.0,[]
+SWE,Sweden,Stockholm,Europe,10621725,450295.0,62.0,15.0,"['FIN', 'NOR']"
+CHE,Switzerland,Bern,Europe,9175991,41284.0,47.0,8.0,"['AUT', 'FRA', 'ITA', 'LIE', 'DEU']"
+SYR,Syria,Damascus,Asia,26472497,185180.0,35.0,38.0,"['IRQ', 'ISR', 'JOR', 'LBN', 'TUR']"
+STP,São Tomé and Príncipe,São Tomé,Africa,220372,964.0,1.0,7.0,[]
+TWN,Taiwan,Taipei,Asia,23204000,36193.0,23.5,121.0,[]
+TJK,Tajikistan,Dushanbe,Asia,10721000,143100.0,39.0,71.0,"['AFG', 'CHN', 'KGZ', 'UZB']"
+TZA,Tanzania,Dodoma,Africa,70038850,945087.0,-6.0,35.0,"['BDI', 'COD', 'KEN', 'MWI', 'MOZ', 'RWA', 'UGA', 'ZMB']"
+THA,Thailand,Bangkok,Asia,70250751,513120.0,15.0,100.0,"['MMR', 'KHM', 'LAO', 'MYS']"
+TLS,Timor-Leste,Dili,Asia,1409452,14874.0,-8.83333333,125.91666666,['IDN']
+TGO,Togo,Lomé,Africa,8095498,56785.0,8.0,1.16666666,"['BEN', 'BFA', 'GHA']"
+TKL,Tokelau,Fakaofo,Oceania,1411,12.0,-9.0,-172.0,[]
+TON,Tonga,Nuku'alofa,Oceania,100179,747.0,-20.0,-175.0,[]
+TTO,Trinidad and Tobago,Port of Spain,Americas,1512779,5130.0,10.6918,-61.2225,[]
+TUN,Tunisia,Tunis,Africa,11992843,163610.0,34.0,9.0,"['DZA', 'LBY']"
+TUR,Turkey,Ankara,Asia,86092168,783562.0,39.0,35.0,"['ARM', 'AZE', 'BGR', 'GEO', 'GRC', 'IRN', 'IRQ', 'SYR']"
+TKM,Turkmenistan,Ashgabat,Asia,7057841,488100.0,40.0,60.0,"['AFG', 'IRN', 'KAZ', 'UZB']"
+TCA,Turks and Caicos Islands,Cockburn Town,Americas,52299,948.0,21.75,-71.58333333,[]
+TUV,Tuvalu,Funafuti,Oceania,10643,26.0,-8.0,178.0,[]
+UGA,Uganda,Kampala,Africa,45905417,241550.0,1.0,32.0,"['COD', 'KEN', 'RWA', 'SSD', 'TZA']"
+UKR,Ukraine,Kyiv,Europe,28500000,603500.0,49.0,32.0,"['BLR', 'HUN', 'MDA', 'POL', 'ROU', 'RUS', 'SVK']"
+ARE,United Arab Emirates,Abu Dhabi,Asia,11027129,83600.0,24.0,54.0,"['OMN', 'SAU']"
+GBR,United Kingdom,London,Europe,66912637,242900.0,54.0,-2.0,['IRL']
+USA,United States,"Washington, D.C.",Americas,341784857,9372610.0,38.0,-97.0,"['CAN', 'MEX']"
+UMI,United States Minor Outlying Islands,,Americas,300,34.2,19.3,166.633333,[]
+VIR,United States Virgin Islands,Charlotte Amalie,Americas,87146,347.0,18.35,-64.933333,[]
+URY,Uruguay,Montevideo,Americas,3480601,181034.0,-33.0,-56.0,"['ARG', 'BRA']"
+UZB,Uzbekistan,Tashkent,Asia,39047321,447400.0,41.0,64.0,"['AFG', 'KAZ', 'KGZ', 'TJK', 'TKM']"
+VUT,Vanuatu,Port Vila,Oceania,343320,12189.0,-16.0,167.0,[]
+VAT,Vatican City,Vatican City,Europe,882,0.44,41.9,12.45,['ITA']
+VEN,Venezuela,Caracas,Americas,28633711,916445.0,8.0,-66.0,"['BRA', 'COL', 'GUY']"
+VNM,Vietnam,Hanoi,Asia,102300000,331212.0,16.16666666,107.83333333,"['KHM', 'CHN', 'LAO']"
+WLF,Wallis and Futuna,Mata-Utu,Oceania,11151,142.0,-13.3,-176.2,[]
+ESH,Western Sahara,El Aaiún,Africa,510713,266000.0,24.5,-13.0,"['DZA', 'MRT', 'MAR']"
+YEM,Yemen,Sana'a,Asia,32684503,527968.0,15.0,48.0,"['OMN', 'SAU']"
+ZMB,Zambia,Lusaka,Africa,23003214,752612.0,-15.0,30.0,"['AGO', 'BWA', 'COD', 'MWI', 'MOZ', 'NAM', 'TZA', 'ZWE']"
+ZWE,Zimbabwe,Harare,Africa,16175966,390757.0,-20.0,30.0,"['BWA', 'MOZ', 'ZAF', 'ZMB']"
+ALA,Åland Islands,Mariehamn,Europe,30654,1580.0,60.116667,19.9,[]
