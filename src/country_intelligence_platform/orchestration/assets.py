@@ -1,31 +1,121 @@
-
-"""Dagster assets for the country intelligence pipeline."""
+"""Dagster assets for the country intelligence ingestion pipeline."""
 
 from pathlib import Path
+
 import dagster as dg
+import pandas as pd
 
 from country_intelligence_platform.ingestion.rest_countries import fetch_countries
+from country_intelligence_platform.ingestion.open_meteo import fetch_weather
+from country_intelligence_platform.ingestion.travel_advisories import fetch_travel_advisories
+from country_intelligence_platform.ingestion.world_bank import fetch_price_levels
+from country_intelligence_platform.ingestion.big_mac import fetch_big_mac_index
+
+
+def get_project_root() -> Path:
+    return Path(__file__).resolve().parents[3]
+
+
+def save_raw_data(
+    dataframe: pd.DataFrame,
+    filename: str,
+) -> dg.MaterializeResult:
+    output_file = get_project_root() / "data" / "raw" / filename
+    output_file.parent.mkdir(parents=True, exist_ok=True)
+    dataframe.to_csv(output_file, index=False)
+
+    return dg.MaterializeResult(
+        metadata={
+            "rows": len(dataframe),
+            "output_file": str(output_file),
+        }
+    )
 
 
 @dg.asset
 def countries_raw() -> dg.MaterializeResult:
-    """Fetch country metadata and save it to data/raw."""
-
-    project_root = Path(__file__).resolve().parents[3]
-    raw_dir = project_root / "data" / "raw"
-    raw_dir.mkdir(parents=True, exist_ok=True)
-
+    """Fetch and save country metadata."""
     countries = fetch_countries()
-
-    output_file = raw_dir / "countries.csv"
-    countries.to_csv(output_file, index=False)
+    result = save_raw_data(countries, "countries.csv")
 
     return dg.MaterializeResult(
         metadata={
-            "rows": dg.MetadataValue.int(len(countries)),
-            "countries": dg.MetadataValue.int(
-                countries["country_code"].nunique()
-            ),
-            "output_file": dg.MetadataValue.path(str(output_file)),
+            "rows": len(countries),
+            "unique_countries": int(countries["country_code"].nunique()),
+            "output_file": result.metadata["output_file"],
         }
     )
+
+
+@dg.asset(deps=[countries_raw])
+def weather_raw() -> dg.MaterializeResult:
+    """Fetch monthly weather data for countries with capital coordinates."""
+    raw_dir = get_project_root() / "data" / "raw"
+    countries_file = raw_dir / "countries.csv"
+    output_file = raw_dir / "country_weather.csv"
+
+    countries = pd.read_csv(countries_file)
+
+    # Resume from countries already saved in a previous run.
+    if output_file.exists():
+        existing = pd.read_csv(output_file)
+        completed = set(existing["country_code"].dropna().astype(str))
+    else:
+        existing = pd.DataFrame()
+        completed = set()
+
+    for _, country in countries.iterrows():
+        country_code = str(country["country_code"])
+
+        if country_code in completed:
+            continue
+        latitude = country["latitude"]
+        longitude = country["longitude"]
+        if pd.isna(latitude) or pd.isna(longitude):
+            continue
+
+        weather = fetch_weather(float(latitude), float(longitude))
+        if weather.empty:
+            continue
+
+        weather["country_code"] = country_code
+        weather["country_name"] = country["name"]
+        # Save after each country so completed work survives interruptions.
+        weather.to_csv(
+            output_file,
+            mode="a",
+            header=not output_file.exists(),
+            index=False,
+        )
+
+        completed.add(country_code)
+    final_data = pd.read_csv(output_file) if output_file.exists() else pd.DataFrame()
+
+    return dg.MaterializeResult(
+        metadata={
+            "rows": len(final_data),
+            "countries": int(final_data["country_code"].nunique())
+            if not final_data.empty else 0,
+            "output_file": str(output_file),
+        }
+    )
+
+@dg.asset
+def country_advisories_raw() -> dg.MaterializeResult:
+    """Fetch and save country travel advisory data."""
+    advisories = fetch_travel_advisories()
+    return save_raw_data(advisories,"travel_advisories.csv",)
+
+
+@dg.asset
+def world_bank_raw() -> dg.MaterializeResult:
+    """Fetch World Bank price-level data."""
+    data = fetch_price_levels(start_year=2015, end_year=2025)
+    return save_raw_data(data, "world_bank_price_levels.csv")
+
+
+@dg.asset
+def big_mac_raw() -> dg.MaterializeResult:
+    """Fetch the Economist Big Mac Index dataset."""
+    data = fetch_big_mac_index()
+    return save_raw_data(data, "big_mac_index.csv")
