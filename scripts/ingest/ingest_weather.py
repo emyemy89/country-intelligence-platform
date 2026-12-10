@@ -7,7 +7,7 @@ from country_intelligence_platform.ingestion.open_meteo import fetch_weather
 
 
 def main():
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[2]
     raw_dir = project_root / "data" / "raw"
     countries_file = raw_dir / "countries.csv"
     output_file = raw_dir / "country_weather.csv"

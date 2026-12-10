@@ -7,7 +7,7 @@ import pandas as pd
 from country_intelligence_platform.processing.countries import process_advisories
 
 def main():
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[2]
     raw_dir = project_root / "data" / "raw"
     processed_dir = project_root / "data" / "processed"
 

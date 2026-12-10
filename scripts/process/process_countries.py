@@ -6,7 +6,7 @@ from country_intelligence_platform.processing.countries import process_countries
 
 
 def main():
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[2]
     input_file = project_root / "data" / "raw" / "countries.csv"
     output_file = project_root / "data" / "processed" / "countries_processed.csv"
     countries = pd.read_csv(input_file)
