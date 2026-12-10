@@ -160,12 +160,60 @@ def validate_advisories(advisories: pd.DataFrame) -> dict:
             "column": getattr(expectation, "column", None),
             "success": result.success,
         })
-
     successful = sum(result["success"] for result in results)
-
     return {
         "success": successful == len(results),
         "successful_expectations": successful,
         "total_expectations": len(results),
         "results": results,
     }
+
+
+def validate_price_levels(price_levels: pd.DataFrame) -> dict:
+    """Validate processed World Bank price-level data."""
+    context = gx.get_context(mode="ephemeral")
+    data_source = context.data_sources.add_pandas(name="world_bank_source")
+    data_asset = data_source.add_dataframe_asset(name="price_levels")
+    batch_definition = data_asset.add_batch_definition_whole_dataframe(
+        "price_levels_batch"
+    )
+    batch = batch_definition.get_batch(batch_parameters={"dataframe": price_levels})
+
+    expectations = [
+        gx.expectations.ExpectColumnValuesToNotBeNull(column="country_code"),
+        gx.expectations.ExpectColumnValuesToNotBeNull(column="country_name"),
+        gx.expectations.ExpectColumnValuesToNotBeNull(column="year"),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="year",
+            min_value=2015,
+            max_value=2025,
+        ),
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="price_level_index"
+        ),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="price_level_index",
+            min_value=0,
+            strict_min=True,
+        ),
+        gx.expectations.ExpectCompoundColumnsToBeUnique(
+            column_list=["country_code", "year"]
+        ),
+    ]
+
+    results = []
+    for expectation in expectations:
+        result = batch.validate(expectation)
+        results.append({
+            "expectation": expectation.expectation_type,
+            "column": getattr(expectation, "column", None),
+            "success": result.success,
+        })
+    successful = sum(result["success"] for result in results)
+    return {
+        "success": successful == len(results),
+        "successful_expectations": successful,
+        "total_expectations": len(results),
+        "results": results,
+    }
+
