@@ -14,6 +14,8 @@ from country_intelligence_platform.ingestion.big_mac import fetch_big_mac_index
 from country_intelligence_platform.processing.countries import process_countries
 from country_intelligence_platform.processing.countries import process_advisories
 from country_intelligence_platform.processing.weather import process_weather
+from country_intelligence_platform.processing.world_bank import process_price_levels
+from country_intelligence_platform.processing.big_mac import process_big_mac_index
 
 
 def get_project_root() -> Path:
@@ -186,5 +188,55 @@ def weather_processed() -> dg.MaterializeResult:
             "output_file": str(output_file),
         }
     )
+
+
+@dg.asset(deps=[world_bank_raw, countries_processed])
+def world_bank_processed() -> dg.MaterializeResult:
+    project_root = get_project_root()
+    raw_file = (project_root / "data" / "raw" / "world_bank_price_levels.csv")
+    processed_dir = project_root / "data" / "processed"
+    output_file = processed_dir / "world_bank_processed.csv"
+
+    price_levels = pd.read_csv(raw_file)
+    processed = process_price_levels(price_levels)
+
+    processed_dir.mkdir(parents=True, exist_ok=True)
+    processed.to_csv(output_file, index=False)
+
+    return dg.MaterializeResult(
+        metadata={
+            "rows": len(processed),
+            "countries": int(processed["country_code"].nunique()),
+            "year_min": int(processed["year"].min()),
+            "year_max": int(processed["year"].max()),
+            "output_file": str(output_file),
+        }
+    )
+
+
+@dg.asset(deps=[big_mac_raw, countries_processed])
+def big_mac_processed() -> dg.MaterializeResult:
+    project_root = get_project_root()
+    raw_file = (project_root / "data" / "raw" / "big_mac_index.csv")
+    processed_dir = project_root / "data" / "processed"
+    output_file = processed_dir / "big_mac_processed.csv"
+
+    big_mac = pd.read_csv(raw_file)
+    processed = process_price_levels(big_mac)
+
+    processed_dir.mkdir(parents=True, exist_ok=True)
+    processed.to_csv(output_file, index=False)
+
+    return dg.MaterializeResult(
+        metadata={
+            "rows": len(processed),
+            "markets": int(processed["iso_a3"].nunique()),
+            "date_min": str(processed["date"].min().date()),
+            "date_max": str(processed["date"].max().date()),
+            "output_file": str(output_file),
+        }
+    )
+
+
 
 

@@ -9,6 +9,7 @@ from country_intelligence_platform.orchestration.assets import (
     countries_raw, weather_raw,
     country_advisories_raw, world_bank_raw, big_mac_raw,
     countries_processed, advisories_processed, weather_processed,
+    world_bank_processed, big_mac_processed,
 )
 
 defs = dg.Definitions(
@@ -16,4 +17,5 @@ defs = dg.Definitions(
         countries_raw, weather_raw,
         country_advisories_raw, world_bank_raw, big_mac_raw,
         countries_processed, advisories_processed, weather_processed,
+        world_bank_processed, big_mac_processed,
     ])
