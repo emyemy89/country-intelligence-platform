@@ -145,3 +145,44 @@ def validate_price_levels(price_levels: pd.DataFrame) -> dict:
         ),
     ]
     return _run_validation(price_levels, "price_levels", expectations)
+
+
+def validate_big_mac_index(big_mac: pd.DataFrame) -> dict:
+    """Validate processed Big Mac Index data"""
+    expectations = [
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="iso_a3"
+        ),
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="name"
+        ),
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="date"
+        ),
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="currency_code"
+        ),
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="local_price"
+        ),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="local_price", min_value=0, strict_min=True
+        ),
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="dollar_ex"
+        ),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="dollar_ex", min_value=0, strict_min=True
+        ),
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="dollar_price"
+        ),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="dollar_price", min_value=0, strict_min=True
+        ),
+        gx.expectations.ExpectCompoundColumnsToBeUnique(
+            column_list=["iso_a3", "date"]
+        ),
+    ]
+    return _run_validation(big_mac, "big_mac", expectations)
+
