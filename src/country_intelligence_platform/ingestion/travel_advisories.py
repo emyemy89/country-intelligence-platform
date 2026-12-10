@@ -9,12 +9,17 @@ BASE_URL = (
     "FeatureServer/0/query"
 )
 
+
 LEVEL_LABELS = {
     1: "Exercise Normal Precautions",
     2: "Exercise Increased Caution",
     3: "Reconsider Travel",
     4: "Do Not Travel",
+    10: "Exercise Normal Precautions - Contains Areas with Higher Security Risk",
+    20: "Exercise Increased Caution - Contains Areas with Higher Security Risk",
+    30: "Reconsider Travel - Contains Areas with Higher Security Risk",
 }
+
 
 
 def fetch_travel_advisories() -> pd.DataFrame:
