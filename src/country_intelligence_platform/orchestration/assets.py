@@ -68,6 +68,7 @@ def weather_raw() -> dg.MaterializeResult:
     countries_file = raw_dir / "countries.csv"
     output_file = raw_dir / "country_weather.csv"
     countries = pd.read_csv(countries_file)
+    countries = countries.dropna(subset=["country_code"])
     # Resume from countries already saved in a previous run.
     if output_file.exists():
         existing = pd.read_csv(output_file)
@@ -93,7 +94,8 @@ def weather_raw() -> dg.MaterializeResult:
         weather["country_code"] = country_code
         weather["country_name"] = country["name"]
         # Save after each country so completed work survives interruptions.
-        weather.to_csv(output_file, mode="a", header=not output_file.exists(), index=False,)
+        existing = pd.concat([existing, weather], ignore_index=True)
+        existing.to_csv(output_file, index=False)
 
         completed.add(country_code)
     final_data = pd.read_csv(output_file) if output_file.exists() else pd.DataFrame()
@@ -133,7 +135,7 @@ def big_mac_raw() -> dg.MaterializeResult:
 ### PROCESSED
 
 @dg.asset
-def countries_processed(countries_raw: None) -> dg.MaterializeResult:
+def countries_processed() -> dg.MaterializeResult:
     """Clean and standardize raw country metadata."""
     project_root = get_project_root()
     raw_file = project_root / "data" / "raw" / "countries.csv"
