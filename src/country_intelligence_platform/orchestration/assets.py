@@ -13,6 +13,7 @@ from country_intelligence_platform.ingestion.big_mac import fetch_big_mac_index
 
 from country_intelligence_platform.processing.countries import process_countries
 from country_intelligence_platform.processing.countries import process_advisories
+from country_intelligence_platform.processing.weather import process_weather
 
 
 def get_project_root() -> Path:
@@ -163,4 +164,27 @@ def advisories_processed() -> dg.MaterializeResult:
             "output_file": str(output_file),
         }
     )
+
+
+@dg.asset(deps=[weather_raw, countries_processed])
+def weather_processed() -> dg.MaterializeResult:
+    project_root = get_project_root()
+    raw_file = project_root / "data" / "raw" / "country_weather.csv"
+    processed_dir = project_root / "data" / "processed"
+    output_file = processed_dir / "weather_processed.csv"
+    weather = pd.read_csv(raw_file)
+    processed = process_weather(weather)
+    processed_dir.mkdir(parents=True, exist_ok=True)
+    processed.to_csv(output_file, index=False)
+    return dg.MaterializeResult(
+        metadata={
+            "rows": len(processed),
+            "countries": int(processed["country_name"].nunique()),
+            "missing_country_codes": int(
+                processed["country_code"].isna().sum()
+            ),
+            "output_file": str(output_file),
+        }
+    )
+
 
