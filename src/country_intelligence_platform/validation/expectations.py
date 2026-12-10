@@ -67,3 +67,54 @@ def validate_countries(countries: pd.DataFrame) -> dict:
         "total_expectations": len(results),
         "results": results,
     }
+
+def validate_weather(weather: pd.DataFrame) -> dict:
+    context = gx.get_context(mode="ephemeral")
+    data_source = context.data_sources.add_pandas(name="weather_source")
+    data_asset = data_source.add_dataframe_asset(name="weather")
+    batch_definition = data_asset.add_batch_definition_whole_dataframe(
+        "weather_batch"
+    )
+    batch = batch_definition.get_batch(batch_parameters={"dataframe": weather})
+    expectations = [
+        gx.expectations.ExpectColumnValuesToNotBeNull(
+            column="country_name"
+        ),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="month", min_value=1, max_value=12
+        ),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="avg_temperature", min_value=-90, max_value=60
+        ),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="min_temperature", min_value=-90, max_value=60
+        ),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="max_temperature", min_value=-90, max_value=60
+        ),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="precipitation", min_value=0
+        ),
+        gx.expectations.ExpectColumnValuesToBeBetween(
+            column="avg_humidity", min_value=0, max_value=100
+        ),
+        gx.expectations.ExpectCompoundColumnsToBeUnique(
+            column_list=["country_name", "month"]
+        ),
+    ]
+
+    results = []
+    for expectation in expectations:
+        result = batch.validate(expectation)
+        results.append({
+            "expectation": expectation.expectation_type,
+            "column": getattr(expectation, "column", None),
+            "success": result.success,
+        })
+    successful = sum(result["success"] for result in results)
+    return {
+        "success": successful == len(results),
+        "successful_expectations": successful,
+        "total_expectations": len(results),
+        "results": results,
+    }
