@@ -1,5 +1,4 @@
 country_code,name,capital,region,population,area,latitude,longitude,borders
-,Abkhazia,Sukhumi,Asia,244236,8665.0,43.0,41.0,"['GEO', 'RUS']"
 AFG,Afghanistan,Kabul,Asia,43844000,652230.0,33.0,65.0,"['IRN', 'PAK', 'TKM', 'UZB', 'TJK', 'CHN']"
 ALB,Albania,Tirana,Europe,2335930,28748.0,41.0,20.0,"['MNE', 'GRC', 'MKD', 'UNK']"
 DZA,Algeria,Algiers,Africa,47400000,2381741.0,28.0,3.0,"['TUN', 'LBY', 'NER', 'ESH', 'MRT', 'MLI', 'MAR']"
