@@ -7,7 +7,7 @@ from country_intelligence_platform.ingestion.world_bank import (
 
 
 def main():
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[2]
     raw_dir = project_root / "data" / "raw"
 
     raw_dir.mkdir(parents=True, exist_ok=True)
