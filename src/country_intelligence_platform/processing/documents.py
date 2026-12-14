@@ -93,6 +93,10 @@ def extract_sections(html: str) -> list[dict]:
             for unwanted in block.select(selector):
                 unwanted.decompose()
         text = block.get_text(" ", strip=True)
+        text = re.sub(r"\s+([,.;:!?])", r"\1", text)
+        text = re.sub(r"\(\s+", "(", text)
+        text = re.sub(r"\s+\)", ")", text)
+        text = re.sub(r"\s+", " ", text).strip()
         if text:
             current_text.append(text)
     save_section()
