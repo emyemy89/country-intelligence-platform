@@ -1,6 +1,15 @@
-"""Extract clean, structured text from Wikivoyage HTML."""
+"""
+Extract clean, structured text from Wikivoyage HTML.
+Chunking logic, sentence transformers.
+"""
 
+import re
+from transformers import AutoTokenizer
 from bs4 import BeautifulSoup, Tag
+
+MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
+MAX_TOKENS = 220
+OVERLAP_TOKENS = 30
 
 
 def extract_sections(html: str) -> list[dict]:
@@ -84,3 +93,49 @@ def extract_sections(html: str) -> list[dict]:
     save_section()
 
     return sections
+
+
+def chunk_sections(sections: list[dict], max_tokens: int = MAX_TOKENS, overlap_tokens: int = OVERLAP_TOKENS,
+) -> list[dict]:
+    tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
+    chunks = []
+    for section in sections:
+        sentences = re.split(
+            r"(?<=[.!?])\s+",
+            section["text"],
+        )
+        current_tokens = []
+        def save_chunk():
+            if not current_tokens:
+                return
+            chunks.append({
+                "section_title": section["section_title"],
+                "text": tokenizer.decode(
+                    current_tokens,
+                    skip_special_tokens=True,
+                ).strip(),
+            })
+        for sentence in sentences:
+            sentence_tokens = tokenizer.encode(sentence, add_special_tokens=False,)
+            # Split exceptionally long sentences.
+            if len(sentence_tokens) > max_tokens:
+                if current_tokens:
+                    save_chunk()
+                    current_tokens = current_tokens[-overlap_tokens:]
+                for start in range(0, len(sentence_tokens), max_tokens - overlap_tokens):
+                    part = sentence_tokens[start:start + max_tokens]
+                    chunks.append({
+                        "section_title": section["section_title"],
+                        "text": tokenizer.decode(part, skip_special_tokens=True,
+                        ).strip(),
+                    })
+                current_tokens = []
+                continue
+
+            if len(current_tokens) + len(sentence_tokens) > max_tokens:
+                save_chunk()
+                current_tokens = current_tokens[-overlap_tokens:]
+            current_tokens.extend(sentence_tokens)
+        save_chunk()
+
+    return chunks
