@@ -1,7 +1,7 @@
 """Test Wikivoyage article ingestion and section extraction."""
 
 from country_intelligence_platform.ingestion.wikivoyage import fetch_article
-from country_intelligence_platform.processing.documents import extract_sections, chunk_sections
+from country_intelligence_platform.processing.documents import extract_sections, chunk_sections, validate_chunks
 
 
 def main():
@@ -14,6 +14,7 @@ def main():
         print(section["text"][:500])
 
     chunks = chunk_sections(sections)
+    validate_chunks(chunks)
     print(f"Generated chunks: {len(chunks)}")
     for chunk in chunks[:5]:
         print(f"\n--- {chunk['section_title']} ---")
