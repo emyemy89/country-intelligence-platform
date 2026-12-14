@@ -3,7 +3,9 @@ Extract clean, structured text from Wikivoyage HTML.
 Chunking logic, sentence transformers.
 """
 
+import os
 import re
+from dotenv import load_dotenv
 from transformers import AutoTokenizer
 from bs4 import BeautifulSoup, Tag
 
@@ -11,6 +13,9 @@ MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 MAX_TOKENS = 220
 OVERLAP_TOKENS = 30
 
+load_dotenv()
+
+tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME, token=os.getenv("HF_TOKEN"),)
 
 def extract_sections(html: str) -> list[dict]:
     """Extract article sections while preserving their headings."""
@@ -97,7 +102,6 @@ def extract_sections(html: str) -> list[dict]:
 
 def chunk_sections(sections: list[dict], max_tokens: int = MAX_TOKENS, overlap_tokens: int = OVERLAP_TOKENS,
 ) -> list[dict]:
-    tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
     chunks = []
     for section in sections:
         sentences = re.split(
@@ -142,7 +146,6 @@ def chunk_sections(sections: list[dict], max_tokens: int = MAX_TOKENS, overlap_t
 
 
 def validate_chunks(chunks: list[dict]) -> None:
-    tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
     for index, chunk in enumerate(chunks):
         text = chunk["text"].strip()
         token_count = len(tokenizer.encode(text, add_special_tokens=True))
