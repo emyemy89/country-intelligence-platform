@@ -1,18 +1,17 @@
-"""Test Wikivoyage article ingestion."""
+"""Test Wikivoyage article ingestion and section extraction."""
 
 from country_intelligence_platform.ingestion.wikivoyage import fetch_article
+from country_intelligence_platform.processing.documents import extract_sections
+
 
 def main():
     article = fetch_article("Portugal")
-
-    print(f"Title: {article['title']}")
-    print(f"Page ID: {article['page_id']}")
-    print(f"Revision ID: {article['revision_id']}")
-    print(f"Source: {article['source_url']}")
-    print(f"HTML length: {len(article['html'])} characters")
-
-    print("\nFirst 1000 characters of HTML:")
-    print(article["html"][:1000])
+    sections = extract_sections(article["html"])
+    print(f"Article: {article['title']}")
+    print(f"Extracted sections: {len(sections)}")
+    for section in sections:
+        print(f"\n--- {section['section_title']} ---")
+        print(section["text"][:500])
 
 
 if __name__ == "__main__":

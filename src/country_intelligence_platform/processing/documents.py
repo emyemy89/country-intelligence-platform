@@ -1,0 +1,74 @@
+"""Extract clean, structured text from Wikivoyage HTML."""
+
+from bs4 import BeautifulSoup, Tag
+
+
+def extract_sections(html: str) -> list[dict]:
+    """Extract article sections while preserving their headings."""
+    soup = BeautifulSoup(html, "html.parser")
+    content = soup.select_one("div.mw-parser-output")
+
+    if content is None:
+        raise ValueError("Could not find Wikivoyage article content.")
+
+    sections = []
+    current_section = "Introduction"
+    current_parent = None
+    current_text = []
+
+    # Some elements that do not contribute useful travel information.
+    unwanted_selectors = [
+        ".mw-editsection",
+        ".reference",
+        ".mw-references-wrap",
+        ".navbox",
+        ".metadata",
+        ".ambox",
+        ".toc",
+        ".catlinks",
+        ".mw-jump-link",
+        "script",
+        "style",
+    ]
+
+    def save_section():
+        text = " ".join(current_text).strip()
+        if text:
+            sections.append({
+                "section_title": current_section,
+                "text": text,
+            })
+    for element in content.children:
+        if not isinstance(element, Tag):
+            continue
+        # Wikivoyage headings may be wrapped in div.mw-heading.
+        heading = (
+            element
+            if element.name in {"h2", "h3", "h4", "h5", "h6"}
+            else element.find(["h2", "h3", "h4", "h5", "h6"])
+        )
+        if heading:
+            save_section()
+            level = int(heading.name[1])
+            heading_title = heading.get_text(" ", strip=True)
+            if level == 2:
+                current_parent = heading_title
+                current_section = heading_title
+            elif level == 3 and current_parent:
+                current_section = f"{current_parent} > {heading_title}"
+            else:
+                current_section = heading_title
+            current_text = []
+            continue
+
+        # Work on a copy so the original HTML remains untouched.
+        block = BeautifulSoup(str(element), "html.parser")
+        for selector in unwanted_selectors:
+            for unwanted in block.select(selector):
+                unwanted.decompose()
+        text = block.get_text(" ", strip=True)
+        if text:
+            current_text.append(text)
+    save_section()
+
+    return sections
