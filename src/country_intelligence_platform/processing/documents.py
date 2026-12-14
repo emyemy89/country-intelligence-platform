@@ -100,47 +100,90 @@ def extract_sections(html: str) -> list[dict]:
     return sections
 
 
+
+
 def chunk_sections(sections: list[dict], max_tokens: int = MAX_TOKENS, overlap_tokens: int = OVERLAP_TOKENS,
 ) -> list[dict]:
     chunks = []
+
+    def count_tokens(text: str) -> int:
+        return len(tokenizer.encode(text, add_special_tokens=False))
+
     for section in sections:
-        sentences = re.split(
-            r"(?<=[.!?])\s+",
-            section["text"],
-        )
-        current_tokens = []
-        def save_chunk():
-            if not current_tokens:
-                return
-            chunks.append({
-                "section_title": section["section_title"],
-                "text": tokenizer.decode(
-                    current_tokens,
-                    skip_special_tokens=True,
-                ).strip(),
-            })
+        sentences = re.split(r"(?<=[.!?])\s+", section["text"].strip())
+        current_sentences = []
+        current_count = 0
+
+        def save_chunk(sentences_to_save):
+            text = " ".join(sentences_to_save).strip()
+            if text:
+                chunks.append({
+                    "section_title": section["section_title"],
+                    "text": text,
+                })
+
         for sentence in sentences:
-            sentence_tokens = tokenizer.encode(sentence, add_special_tokens=False,)
-            # Split exceptionally long sentences.
-            if len(sentence_tokens) > max_tokens:
-                if current_tokens:
-                    save_chunk()
-                    current_tokens = current_tokens[-overlap_tokens:]
-                for start in range(0, len(sentence_tokens), max_tokens - overlap_tokens):
-                    part = sentence_tokens[start:start + max_tokens]
-                    chunks.append({
-                        "section_title": section["section_title"],
-                        "text": tokenizer.decode(part, skip_special_tokens=True,
-                        ).strip(),
-                    })
-                current_tokens = []
+            if not sentence.strip():
                 continue
 
-            if len(current_tokens) + len(sentence_tokens) > max_tokens:
-                save_chunk()
-                current_tokens = current_tokens[-overlap_tokens:]
-            current_tokens.extend(sentence_tokens)
-        save_chunk()
+            sentence_count = count_tokens(sentence)
+
+            # Split exceptionally long sentences using original text offsets.
+            if sentence_count > max_tokens:
+                if current_sentences:
+                    save_chunk(current_sentences)
+                    current_sentences = []
+                    current_count = 0
+
+                encoded = tokenizer(
+                    sentence,
+                    add_special_tokens=False,
+                    return_offsets_mapping=True,
+                )
+                offsets = encoded["offset_mapping"]
+
+                start = 0
+                while start < len(offsets):
+                    end = min(start + max_tokens, len(offsets))
+                    char_start = offsets[start][0]
+                    char_end = offsets[end - 1][1]
+
+                    chunks.append({
+                        "section_title": section["section_title"],
+                        "text": sentence[char_start:char_end],
+                    })
+
+                    if end == len(offsets):
+                        break
+
+                    start = max(start + 1, end - overlap_tokens)
+
+                continue
+
+            if current_count + sentence_count > max_tokens:
+                save_chunk(current_sentences)
+
+                # Retain previous sentences as overlap.
+                overlap = []
+                overlap_count = 0
+
+                for previous in reversed(current_sentences):
+                    previous_count = count_tokens(previous)
+
+                    if overlap_count + previous_count > overlap_tokens:
+                        break
+
+                    overlap.insert(0, previous)
+                    overlap_count += previous_count
+
+                current_sentences = overlap
+                current_count = overlap_count
+
+            current_sentences.append(sentence)
+            current_count += sentence_count
+
+        if current_sentences:
+            save_chunk(current_sentences)
 
     return chunks
 
@@ -148,7 +191,9 @@ def chunk_sections(sections: list[dict], max_tokens: int = MAX_TOKENS, overlap_t
 def validate_chunks(chunks: list[dict]) -> None:
     for index, chunk in enumerate(chunks):
         text = chunk["text"].strip()
-        token_count = len(tokenizer.encode(text, add_special_tokens=True))
+        token_count = len(
+            tokenizer.encode(text, add_special_tokens=True)
+        )
 
         if not text:
             raise ValueError(f"Chunk {index} is empty.")
@@ -158,4 +203,3 @@ def validate_chunks(chunks: list[dict]) -> None:
                 f"Chunk {index} exceeds the model limit: "
                 f"{token_count} tokens."
             )
-
