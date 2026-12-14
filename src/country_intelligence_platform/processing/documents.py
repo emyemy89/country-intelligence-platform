@@ -139,3 +139,20 @@ def chunk_sections(sections: list[dict], max_tokens: int = MAX_TOKENS, overlap_t
         save_chunk()
 
     return chunks
+
+
+def validate_chunks(chunks: list[dict]) -> None:
+    tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
+    for index, chunk in enumerate(chunks):
+        text = chunk["text"].strip()
+        token_count = len(tokenizer.encode(text, add_special_tokens=True))
+
+        if not text:
+            raise ValueError(f"Chunk {index} is empty.")
+
+        if token_count > 256:
+            raise ValueError(
+                f"Chunk {index} exceeds the model limit: "
+                f"{token_count} tokens."
+            )
+
