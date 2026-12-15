@@ -5,7 +5,7 @@ from country_intelligence_platform.ingestion.rest_countries import fetch_countri
 
 
 def main():
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[2]
     output_dir = project_root / "data" / "raw"
     output_dir.mkdir(parents=True, exist_ok=True)
 

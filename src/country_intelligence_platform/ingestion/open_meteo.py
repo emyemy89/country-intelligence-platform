@@ -52,18 +52,34 @@ def fetch_weather(
     df = pd.DataFrame(daily)
 
     df["time"] = pd.to_datetime(df["time"])
+    df["year"] = df["time"].dt.year
     df["month"] = df["time"].dt.month
 
-    monthly = (
-        df.groupby("month")
+    # First calculate monthly values for each individual year.
+    yearly_monthly = (
+        df.groupby(["year", "month"])
         .agg(
             avg_temperature=("temperature_2m_mean", "mean"),
             min_temperature=("temperature_2m_min", "mean"),
             max_temperature=("temperature_2m_max", "mean"),
-            precipitation=("precipitation_sum", "mean"),
+            precipitation=("precipitation_sum", "sum"),
             avg_humidity=("relative_humidity_2m_mean", "mean"),
         )
         .reset_index()
     )
 
+    # Then calculate the average monthly climate across all years.
+    monthly = (
+        yearly_monthly.groupby("month")
+        .agg(
+            avg_temperature=("avg_temperature", "mean"),
+            min_temperature=("min_temperature", "mean"),
+            max_temperature=("max_temperature", "mean"),
+            precipitation=("precipitation", "mean"),
+            avg_humidity=("avg_humidity", "mean"),
+        )
+        .reset_index()
+    )
+
     return monthly
+

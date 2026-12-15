@@ -6,7 +6,7 @@ from country_intelligence_platform.ingestion.big_mac import fetch_big_mac_index
 
 
 def main():
-    project_root = Path(__file__).resolve().parents[1]
+    project_root = Path(__file__).resolve().parents[2]
     raw_dir = project_root / "data" / "raw"
     raw_dir.mkdir(parents=True, exist_ok=True)
     big_mac_data = fetch_big_mac_index()

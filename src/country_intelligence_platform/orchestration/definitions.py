@@ -6,19 +6,24 @@ uv run dagster dev -m country_intelligence_platform.orchestration.definitions
 import dagster as dg
 
 from country_intelligence_platform.orchestration.assets import (
-    countries_raw,
-    weather_raw,
-    country_advisories_raw,
-    world_bank_raw,
-    big_mac_raw,
+    # Raw
+    countries_raw, weather_raw,
+    country_advisories_raw, world_bank_raw, big_mac_raw,
+    # Process
+    countries_processed, advisories_processed, weather_processed,
+    world_bank_processed, big_mac_processed,
+    # Validate
+    countries_validated, weather_validated,
+    advisories_validated, world_bank_validated, big_mac_validated,
 )
+
 
 defs = dg.Definitions(
     assets=[
-        countries_raw,
-        weather_raw,
-        country_advisories_raw,
-        world_bank_raw,
-        big_mac_raw,
-    ]
-)
+        countries_raw, weather_raw,
+        country_advisories_raw, world_bank_raw, big_mac_raw,
+        countries_processed, weather_processed,
+        advisories_processed, world_bank_processed, big_mac_processed,
+        countries_validated, weather_validated,
+        advisories_validated, world_bank_validated, big_mac_validated,
+    ])
