@@ -135,11 +135,22 @@ def main():
                 with raw_file.open("r", encoding="utf-8") as file:
                     article = json.load(file)
 
+
             else:
                 print("  Downloading article...")
-                article = fetch_article(country_name)
+                while True:
+                    try:
+                        article = fetch_article(country_name)
+                        break
+                    except httpx.HTTPStatusError as error:
+                        if error.response.status_code != 429:
+                            raise
+                        print("  API rate limit reached. Waiting 5 minutes...")
+                        time.sleep(300)
+                        print("  Retrying the same country...")
 
                 with raw_file.open("w", encoding="utf-8") as file:
+
                     json.dump(article, file, ensure_ascii=False)
 
             # Extract and chunk article.
@@ -170,12 +181,6 @@ def main():
             save_jsonl(records, checkpoint)
 
             print(f"  Retrieved and saved {len(records)} chunks.")
-
-        except httpx.HTTPStatusError as error:
-            if error.response.status_code == 429:
-                print("  API rate limit reached. Stopping ingestion.")
-                print("  Rerun later to resume from the next country.")
-                break
 
             failed_countries.append({
                 "country_code": country_code,
