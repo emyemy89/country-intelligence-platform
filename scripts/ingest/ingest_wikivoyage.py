@@ -182,13 +182,6 @@ def main():
 
             print(f"  Retrieved and saved {len(records)} chunks.")
 
-            failed_countries.append({
-                "country_code": country_code,
-                "country_name": country_name,
-                "error": str(error),
-            })
-            print(f"  Failed: {error}")
-
         except Exception as error:
             failed_countries.append({
                 "country_code": country_code,
