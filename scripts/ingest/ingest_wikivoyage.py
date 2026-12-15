@@ -20,6 +20,51 @@ def save_jsonl(records, output_file):
             file.write(json.dumps(record, ensure_ascii=False) + "\n")
 
 
+def load_valid_checkpoint(checkpoint: Path, country_code: str):
+    """Load and validate a country's existing processed checkpoint."""
+    try:
+        records = []
+        with checkpoint.open("r", encoding="utf-8") as file:
+            for line in file:
+                if line.strip():
+                    records.append(json.loads(line))
+        if not records:
+            return None
+        required_fields = {"country_code", "chunk_index", "section_title", "text",}
+
+        for record in records:
+            if not required_fields.issubset(record):
+                return None
+            if record["country_code"] != country_code:
+                return None
+            if not isinstance(record["text"], str) or not record["text"].strip():
+                return None
+            # Add IDs to older records that do not have them.
+            record["chunk_id"] = (
+                f"{country_code}_{int(record['chunk_index']):04d}"
+            )
+        # Ensure chunk IDs are unique.
+        chunk_ids = [record["chunk_id"] for record in records]
+        if len(chunk_ids) != len(set(chunk_ids)):
+            return None
+        # Validate token lengths using the existing tokenizer.
+        chunks = [
+            {
+                "section_title": record["section_title"],
+                "text": record["text"],
+            }
+            for record in records
+        ]
+        validate_chunks(chunks)
+        # Save the migrated records, including their new IDs.
+        save_jsonl(records, checkpoint)
+        return records
+
+    except (OSError, ValueError, KeyError, TypeError, json.JSONDecodeError):
+        return None
+
+
+
 def main():
     project_root = Path(__file__).resolve().parents[2]
 
@@ -69,10 +114,16 @@ def main():
         checkpoint = country_chunks_dir / f"{country_code}.jsonl"
         raw_file = raw_dir / f"{country_code}.json"
 
-        # Skip countries already processed.
+        # Skip countries already processed if the existing checkpoint is valid.
         if checkpoint.exists():
-            print(f"Skipping {country_name} ({country_code}): already processed.")
-            continue
+            existing_records = load_valid_checkpoint(checkpoint, country_code,)
+            if existing_records is not None:
+                print(
+                    f"Skipping {country_name} ({country_code}): "
+                    f"{len(existing_records)} valid chunks found."
+                )
+                continue
+            print("  Existing checkpoint is invalid. Reprocessing from raw data.")
 
         print(f"Processing {country_name} ({country_code})...")
 
@@ -112,6 +163,7 @@ def main():
                     "text": chunk["text"],
                     "source_url": article["source_url"],
                     "revision_id": article["revision_id"],
+                    "chunk_id": f"{country_code}_{index:04d}",
                 })
 
             # Save immediately: this is the completion checkpoint.
