@@ -4,8 +4,9 @@ from country_intelligence_platform.processing.embeddings import generate_embeddi
 
 def main():
     root = Path(__file__).resolve().parents[2]
-    input_file = root / "data" / "processed" / "wikivoyage_chunks.jsonl"
-    output_file = root / "data" / "processed" / "wikivoyage_embeddings.jsonl"
+    data_dir = root / "data" / "processed" / "wikivoyage"
+    input_file = data_dir / "wikivoyage_chunks.jsonl"
+    output_file = data_dir / "wikivoyage_embeddings.jsonl"
     generate_embeddings(input_file, output_file)
 
 
