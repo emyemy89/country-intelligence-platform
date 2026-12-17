@@ -16,6 +16,14 @@ from country_intelligence_platform.orchestration.assets import (
     countries_validated, weather_validated,
     advisories_validated, world_bank_validated, big_mac_validated,
 )
+from country_intelligence_platform.orchestration.hopsworks_assets import (
+    country_profiles_uploaded,
+    country_climate_uploaded,
+    travel_advisories_uploaded,
+    world_bank_price_levels_uploaded,
+    big_mac_index_uploaded,
+    structured_feature_views_created,
+)
 
 
 defs = dg.Definitions(
@@ -26,4 +34,7 @@ defs = dg.Definitions(
         advisories_processed, world_bank_processed, big_mac_processed,
         countries_validated, weather_validated,
         advisories_validated, world_bank_validated, big_mac_validated,
+        country_profiles_uploaded, country_climate_uploaded,
+        travel_advisories_uploaded, world_bank_price_levels_uploaded,
+        big_mac_index_uploaded, structured_feature_views_created,
     ])

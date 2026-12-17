@@ -134,7 +134,7 @@ def big_mac_raw() -> dg.MaterializeResult:
 
 ### PROCESSED
 
-@dg.asset
+@dg.asset(deps=[countries_raw])
 def countries_processed() -> dg.MaterializeResult:
     """Clean and standardize raw country metadata."""
     project_root = get_project_root()
