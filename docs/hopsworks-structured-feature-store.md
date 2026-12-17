@@ -20,28 +20,15 @@ All Hopsworks uploads and view creation use Dagster's `hopsworks` concurrency po
 
 ## Team setup and run
 
-Each teammate should clone/pull the branch, install its locked dependencies, and provide their own Hopsworks credentials through `.env` or environment variables:
 
 ```bash
 uv sync
 ```
 
-Required variables:
-
-```dotenv
-HOPSWORKS_PROJECT=your_project_name
-HOPSWORKS_API_KEY=your_api_key
-```
-
-From the repository root, start Dagster with the same command on Windows, macOS, and Linux:
-
 ```bash
 uv run python scripts/run_dagster.py
 ```
 
-The Python script uses a persistent per-user Dagster instance, sets the `hopsworks` pool limit to one, and starts the Dagster UI. It reapplies the same pool limit at startup, so teammates do not need a separate setup command. To use a different persistent instance location, set `DAGSTER_HOME` before running the script.
-
-In Dagster, materialize the validated assets and their upload assets. Include `structured_feature_views_created` to create the two views after profile, climate, and advisory uploads succeed. Confirm successful runs in Dagster and check the groups and views in the Hopsworks project.
 
 ## Files changed
 
