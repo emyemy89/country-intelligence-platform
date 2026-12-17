@@ -19,32 +19,37 @@ def _upload(filename: str, name: str, primary_key: list[str]) -> dg.MaterializeR
     return dg.MaterializeResult(metadata=result)
 
 
-@dg.asset(deps=["countries_validated"])
+@dg.asset(deps=["countries_validated"], pool="hopsworks")
 def country_profiles_uploaded() -> dg.MaterializeResult:
     return _upload("countries_processed.csv", "country_profiles", ["country_code"])
 
 
-@dg.asset(deps=["weather_validated"])
+# Assign Hopsworks operations to one Dagster concurrency pool so the instance
+# can serialize them without adding false data dependencies between datasets.
+@dg.asset(deps=["weather_validated"], pool="hopsworks")
 def country_climate_uploaded() -> dg.MaterializeResult:
     return _upload("weather_processed.csv", "country_climate", ["country_code", "month"])
 
 
-@dg.asset(deps=["advisories_validated"])
+@dg.asset(deps=["advisories_validated"], pool="hopsworks")
 def travel_advisories_uploaded() -> dg.MaterializeResult:
     return _upload("advisories_processed.csv", "travel_advisories", ["country_code", "country_name"])
 
 
-@dg.asset(deps=["world_bank_validated"])
+@dg.asset(deps=["world_bank_validated"], pool="hopsworks")
 def world_bank_price_levels_uploaded() -> dg.MaterializeResult:
     return _upload("world_bank_processed.csv", "world_bank_price_levels", ["country_code", "year"])
 
 
-@dg.asset(deps=["big_mac_validated"])
+@dg.asset(deps=["big_mac_validated"], pool="hopsworks")
 def big_mac_index_uploaded() -> dg.MaterializeResult:
     return _upload("big_mac_processed.csv", "big_mac_index", ["iso_a3", "date"])
 
 
-@dg.asset(deps=[country_profiles_uploaded, country_climate_uploaded, travel_advisories_uploaded])
+@dg.asset(
+    deps=[country_profiles_uploaded, country_climate_uploaded, travel_advisories_uploaded],
+    pool="hopsworks",
+)
 def structured_feature_views_created() -> dg.MaterializeResult:
     create_structured_feature_views(get_feature_store())
     return dg.MaterializeResult(metadata={"feature_views": ["country_climate_fv", "travel_advisories_fv"], "version": 1})

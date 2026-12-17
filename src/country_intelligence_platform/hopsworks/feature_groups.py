@@ -26,5 +26,7 @@ def write_feature_group(
         online_enabled=False,
         time_travel_format="DELTA",
     )
-    group.insert(dataframe)
+    # Non-Spark Hopsworks clients can return before the write job has finished.
+    # Wait so Dagster only reports materialization after Hopsworks confirms the write.
+    group.insert(dataframe, wait=True)
     return {"rows_uploaded": len(dataframe), "feature_group": name, "version": 1}

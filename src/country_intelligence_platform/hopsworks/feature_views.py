@@ -7,7 +7,12 @@ def create_structured_feature_views(feature_store):
     climate = feature_store.get_feature_group(name="country_climate", version=1)
     advisories = feature_store.get_feature_group(name="travel_advisories", version=1)
 
-    climate_query = profiles.select_all().join(climate.select_all(), on=["country_code"])
+    # Use climate as the root (left) group. Hopsworks requires the join to cover
+    # the complete primary key of the joined (right) group; profiles' key is only
+    # country_code, while climate's country_code + month grain remains intact.
+    climate_query = climate.select_all().join(
+        profiles.select_all(), on=["country_code"]
+    )
     feature_store.get_or_create_feature_view(
         name="country_climate_fv", version=1, query=climate_query
     )
