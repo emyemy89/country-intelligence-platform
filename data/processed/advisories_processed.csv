@@ -1,7 +1,7 @@
 country_name,advisory_level,advisory_label,advisory_date,advisory_url,country_code
 Afghanistan,4,Do Not Travel,2024-07-29,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/afghanistan-advisory.html,AFG
-Albania,20,Other advisory code: 20,2023-07-13,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/albania-travel-advisory.html,ALB
-Algeria,20,Other advisory code: 20,2024-09-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/algeria-travel-advisory.html,DZA
+Albania,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-07-13,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/albania-travel-advisory.html,ALB
+Algeria,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-09-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/algeria-travel-advisory.html,DZA
 American Samoa,1,Exercise Normal Precautions,, ,ASM
 Andorra,1,Exercise Normal Precautions,2023-07-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/andorra-travel-advisory.html,AND
 Angola,2,Exercise Increased Caution,2024-09-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/angola-travel-advisory.html,AGO
@@ -9,67 +9,67 @@ Anguilla,1,Exercise Normal Precautions,2024-08-23,https://travel.state.gov/conte
 Antarctica,2,Exercise Increased Caution,2022-10-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/antarctica-travel-advisory.html,ATA
 Antigua and Barbuda,1,Exercise Normal Precautions,2024-08-22,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/antigua-and-barbuda-travel-advisory.html,ATG
 Argentina,1,Exercise Normal Precautions,2023-08-18,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/argentina-travel-advisory.html,ARG
-Armenia,20,Other advisory code: 20,2024-04-09,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/armenia-travel-advisory.html,ARM
+Armenia,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-04-09,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/armenia-travel-advisory.html,ARM
 Aruba,1,Exercise Normal Precautions,2024-08-19,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/aruba-travel-advisory.html,ABW
 Australia,1,Exercise Normal Precautions,2023-09-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/australia-travel-advisory.html,AUS
 Austria,1,Exercise Normal Precautions,2024-08-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/austria-travel-advisory.html,AUT
-Azerbaijan,20,Other advisory code: 20,2023-11-02,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/azerbaijan-travel-advisory.html,AZE
+Azerbaijan,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-11-02,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/azerbaijan-travel-advisory.html,AZE
 Azores,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/portugal-travel-advisory.html,PRT
 The Bahamas,2,Exercise Increased Caution,2024-01-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/the-bahamas-travel-advisory.html,BHS
 Bahrain,2,Exercise Increased Caution,2024-09-09,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bahrain-travel-advisory.html,BHR
-Bangladesh,30,Other advisory code: 30,2024-09-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bangladesh-travel-advisory.html,BGD
+Bangladesh,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-09-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bangladesh-travel-advisory.html,BGD
 Barbados,1,Exercise Normal Precautions,2024-08-22,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/barbados-travel-advisory.html,BRB
 Belarus,4,Do Not Travel,2023-07-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/belarus-travel-advisory.html,BLR
 Belgium,2,Exercise Increased Caution,2023-07-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/belgium-travel-advisory.html,BEL
-Belize,20,Other advisory code: 20,2023-11-13,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/belizetravel-advisory.html,BLZ
-Benin,20,Other advisory code: 20,2024-05-24,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/benin-travel-advisory.html,BEN
+Belize,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-11-13,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/belizetravel-advisory.html,BLZ
+Benin,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-05-24,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/benin-travel-advisory.html,BEN
 Bermuda,1,Exercise Normal Precautions,2024-11-12,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bermuda-travel-advisory.html,BMU
 Bhutan,1,Exercise Normal Precautions,2024-06-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bhutan-travel-advisory.html,BTN
-Bolivia,20,Other advisory code: 20,2023-06-06,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bolivia-travel-advisory.html,BOL
+Bolivia,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-06-06,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bolivia-travel-advisory.html,BOL
 Bonaire,1,Exercise Normal Precautions,2024-08-19,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bonaire-travel-advisory.html,BES
 Bosnia and Herzegovina,2,Exercise Increased Caution,2023-07-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bosinia-and-herzegovina-travel-advisory.html,BIH
 Botswana,1,Exercise Normal Precautions,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/botswana-travel-advisory.html,BWA
 Bouvet Island,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/norway-travel-advisory.html,BVT
-Brazil,20,Other advisory code: 20,2023-10-19,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/brazil-travel-advisory.html,BRA
+Brazil,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-10-19,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/brazil-travel-advisory.html,BRA
 British Indian Ocean Territory,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-kingdom-travel-advisory.html,IOT
 British Virgin Islands,1,Exercise Normal Precautions,2024-08-22,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/british-virgin-islands-travel-advisory.html,VGB
 Brunei Darussalam,1,Exercise Normal Precautions,2023-12-19,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/brunei-travel-advisory.html,BRN
 Bulgaria,1,Exercise Normal Precautions,2024-08-15,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bulgaria-travel-advisory.html,BGR
 Burkina Faso,4,Do Not Travel,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/burkina-faso-travel-advisory.html,BFA
-Burundi,30,Other advisory code: 30,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/burundi-travel-advisory.html,BDI
-Cabo Verde,10,Other advisory code: 10,2024-09-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cabo-verde-travel-advisory.html,CPV
-Cambodia,10,Other advisory code: 10,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cambodia-travel-advisory.html,KHM
-Cameroon,20,Other advisory code: 20,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cameroon-travel-advisory.html,CMR
+Burundi,30,Reconsider Travel - Contains Areas with Higher Security Risk,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/burundi-travel-advisory.html,BDI
+Cabo Verde,10,Exercise Normal Precautions - Contains Areas with Higher Security Risk,2024-09-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cabo-verde-travel-advisory.html,CPV
+Cambodia,10,Exercise Normal Precautions - Contains Areas with Higher Security Risk,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cambodia-travel-advisory.html,KHM
+Cameroon,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cameroon-travel-advisory.html,CMR
 Canary Islands,2,Exercise Increased Caution,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/spain-travel-advisory.html,ESP
 Cayman Islands,1,Exercise Normal Precautions,2024-09-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cayman-islands-travel-advisory.html,CYM
 Central African Republic,4,Do Not Travel,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/central-african-republic-travel-advisory.html,CAF
-Chad,30,Other advisory code: 30,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/chad-travel-advisory.html,TCD
+Chad,30,Reconsider Travel - Contains Areas with Higher Security Risk,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/chad-travel-advisory.html,TCD
 Chile,2,Exercise Increased Caution,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/chile-travel-advisory.html,CHL
 Christmas Island,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/australia-travel-advisory.html,CXR
 Clipperton Island,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/france-travel-advisory.html,FRA
 Cocos Islands,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/australia-travel-advisory.html,CCK
-Colombia,30,Other advisory code: 30,2024-01-02,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/colombia-travel-advisory.html,COL
+Colombia,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-01-02,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/colombia-travel-advisory.html,COL
 Comoros,2,Exercise Increased Caution,2024-05-28,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/comoros-travel-advisory.html,COM
 Republic of the Congo,2,Exercise Increased Caution,2024-10-02,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/republic-of-the-congo-travel-advisory.html,COG
 Democratic Republic of the Congo,3,Reconsider Travel,2024-07-09,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/democratic-republic-of-the-congo-travel-advisory.html,COD
 Cook Islands,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/new-zealand-travel-advisory.html,COK
 Costa Rica,2,Exercise Increased Caution,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/costa-rica-travel-advisory.html,CRI
-Côte d'Ivoire,20,Other advisory code: 20,2024-04-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cote-d-ivoire-travel-advisory.html,CIV
+Côte d'Ivoire,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-04-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cote-d-ivoire-travel-advisory.html,CIV
 Croatia,1,Exercise Normal Precautions,2024-08-15,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/croatia-travel-advisory.html,HRV
 Curaçao,1,Exercise Normal Precautions,2024-08-19,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/curacao-travel-advisory.html,CUW
 Cyprus,1,Exercise Normal Precautions,2023-07-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cyprus-travel-advisory.html,CYP
 Czech Republic,1,Exercise Normal Precautions,2023-07-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/czech-republic-travel-advisory.html,CZE
 Denmark,2,Exercise Increased Caution,2024-09-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/denmark-travel-advisory.html,DNK
-Djibouti,20,Other advisory code: 20,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/djibouti-travel-advisory.html,DJI
+Djibouti,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/djibouti-travel-advisory.html,DJI
 Dominica,1,Exercise Normal Precautions,2024-08-22,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/dominica-travel-advisory.html,DMA
 Dominican Republic,2,Exercise Increased Caution,2024-06-18,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/dominican-republic-travel-advisory.html,DOM
-Ecuador,20,Other advisory code: 20,2024-03-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/ecuador-travel-advisory.html,ECU
-Egypt,30,Other advisory code: 30,2024-10-15,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/egypt-travel-advisory.html,EGY
+Ecuador,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-03-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/ecuador-travel-advisory.html,ECU
+Egypt,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-10-15,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/egypt-travel-advisory.html,EGY
 El Salvador,2,Exercise Increased Caution,2024-11-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/el-salvador-travel-advisory.html,SLV
 Equatorial Guinea,2,Exercise Increased Caution,2024-04-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/equatorial-guinea-travel-advisory.html,GNQ
 Eritrea,2,Exercise Increased Caution,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/eritrea-travel-advisory.html,ERI
 Estonia,1,Exercise Normal Precautions,2024-07-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/estonia-travel-advisory.html,EST
-Ethiopia,30,Other advisory code: 30,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/ethiopia-travel-advisory.html,ETH
+Ethiopia,30,Reconsider Travel - Contains Areas with Higher Security Risk,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/ethiopia-travel-advisory.html,ETH
 Faroe Islands,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/denmark-travel-advisory.html,FRO
 Fiji,1,Exercise Normal Precautions,2023-08-09,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/fiji-travel-advisory.html,FJI
 Finland,1,Exercise Normal Precautions,2024-08-09,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/finland-travel-advisory.html,FIN
@@ -77,7 +77,7 @@ France,2,Exercise Increased Caution,2023-07-26,https://travel.state.gov/content/
 French Guiana,1,Exercise Normal Precautions,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/french-guiana-travel-advisory.html,GUF
 French Polynesia,1,Exercise Normal Precautions,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/-french-polynesia-travel-advisory.html,PYF
 French Southern Territories,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/france-travel-advisory.html,ATF
-Gabon,10,Other advisory code: 10,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/gabon-travel-advisory.html,GAB
+Gabon,10,Exercise Normal Precautions - Contains Areas with Higher Security Risk,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/gabon-travel-advisory.html,GAB
 The Gambia,2,Exercise Increased Caution,2024-10-16,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/the-gambia-travel-advisory.html,GMB
 Georgia,1,Exercise Normal Precautions,2023-07-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/georgia-travel-advisory.html,GEO
 Germany,2,Exercise Increased Caution,2024-05-01,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/germany-travel-advisory.html,DEU
@@ -89,35 +89,35 @@ Greenland,2,Exercise Increased Caution,2024-10-29,https://travel.state.gov/conte
 Grenada,1,Exercise Normal Precautions,2024-11-12,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/grenada-travel-advisory.html,GRD
 Guadeloupe,1,Exercise Normal Precautions,2024-08-22,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/french-west-indies-travel-advisory.html,GLP
 Guam,1,Exercise Normal Precautions,, ,GUM
-Guatemala,30,Other advisory code: 30,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guatemala-travel-advisory.html,GTM
+Guatemala,30,Reconsider Travel - Contains Areas with Higher Security Risk,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guatemala-travel-advisory.html,GTM
 Guernsey,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-kingdom-travel-advisory.html,GGY
 Guinea,3,Reconsider Travel,2023-12-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guinea-travel-advisory.html,GIN
 Guinea-Bissau,3,Reconsider Travel,2024-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guinea-bissau-travel-advisory.html,GNB
 Guyana,3,Reconsider Travel,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guyana-travel-advisory.html,GUY
 Haiti,4,Do Not Travel,2023-09-18,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/haiti-travel-advisory.html,HTI
 Heard Island and McDonald Islands,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/australia-travel-advisory.html,HMD
-Honduras,30,Other advisory code: 30,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/honduras-travel-advisory.html,HND
+Honduras,30,Reconsider Travel - Contains Areas with Higher Security Risk,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/honduras-travel-advisory.html,HND
 Hungary,1,Exercise Normal Precautions,2024-08-21,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/hungary-travel-advisory.html,HUN
 Iceland,1,Exercise Normal Precautions,2024-08-22,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/iceland-travel-advisory.html,ISL
-India,20,Other advisory code: 20,2024-07-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/india-travel-advisory.html,IND
-Indonesia,20,Other advisory code: 20,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/indonesia-travel-advisory.html,IDN
+India,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-07-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/india-travel-advisory.html,IND
+Indonesia,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/indonesia-travel-advisory.html,IDN
 Iran,4,Do Not Travel,2024-08-14,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/iran-travel-advisory.html,IRN
 Iraq,4,Do Not Travel,2023-10-22,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/iraq-travel-advisory.html,IRQ
 Ireland,1,Exercise Normal Precautions,2024-08-28,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/ireland-travel-advisory.html,IRL
 Isle of Man,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-kingdom-travel-advisory.html,IMN
-Israel,30,Other advisory code: 30,2024-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/israel-west-bank-and-gaza-travel-advisory.html,ISR
+Israel,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/israel-west-bank-and-gaza-travel-advisory.html,ISR
 Italy,2,Exercise Increased Caution,2024-09-12,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/italy-travel-advisory.html,ITA
-Jamaica,30,Other advisory code: 30,2024-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/jamaica-travel-advisory.html,JAM
+Jamaica,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/jamaica-travel-advisory.html,JAM
 Jan Mayen,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/norway-travel-advisory.html,SJM
 Jersey,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-kingdom-travel-advisory.html,JEY
-Jordan,20,Other advisory code: 20,2024-09-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/jordan-travel-advisory.html,JOR
+Jordan,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-09-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/jordan-travel-advisory.html,JOR
 Juan de Nova Island,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/france-travel-advisory.html,ATF
 Kazakhstan,1,Exercise Normal Precautions,2024-08-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kazakhstan-travel-advisory.html,KAZ
-Kenya,20,Other advisory code: 20,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kenya-travel-advisory.html,KEN
+Kenya,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kenya-travel-advisory.html,KEN
 Kiribati,1,Exercise Normal Precautions,2023-08-09,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kiribati-travel-advisory.html,KIR
 Kuwait,1,Exercise Normal Precautions,2023-07-13,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kuwait-travel-advisory.html,KWT
-Kyrgyzstan,10,Other advisory code: 10,2024-03-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/the-kyrgyz-republic-travel-advisory.html,KGZ
-Laos,20,Other advisory code: 20,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/laos-travel-advisory.html,LAO
+Kyrgyzstan,10,Exercise Normal Precautions - Contains Areas with Higher Security Risk,2024-03-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/the-kyrgyz-republic-travel-advisory.html,KGZ
+Laos,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/laos-travel-advisory.html,LAO
 Latvia,1,Exercise Normal Precautions,2024-08-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/latvia-travel-advisory.html,LVA
 Lebanon,4,Do Not Travel,2024-09-28,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/lebanon-travel-advisory.html,LBN
 Lesotho,2,Exercise Increased Caution,2024-09-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/lesotho-travel-advisory.html,LSO
@@ -129,23 +129,23 @@ Luxembourg,1,Exercise Normal Precautions,2022-10-04,https://travel.state.gov/con
 Madagascar,2,Exercise Increased Caution,2024-11-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/madagascar-travel-advisory.html,MDG
 Madeira Islands,3,Reconsider Travel,2021-06-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/portugal-travel-advisory.html,PRT
 Malawi,2,Exercise Increased Caution,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/malawi-travel-advisory.html,MWI
-Malaysia,10,Other advisory code: 10,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/malaysia-travel-advisory.html,MYS
+Malaysia,10,Exercise Normal Precautions - Contains Areas with Higher Security Risk,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/malaysia-travel-advisory.html,MYS
 Maldives,2,Exercise Increased Caution,2024-07-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/maldives-travel-advisory.html,MDV
 Mali,4,Do Not Travel,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/mali-travel-advisory.html,MLI
 Malta,1,Exercise Normal Precautions,2023-07-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/malta-travel-advisory.html,MLT
 Marshall Islands,1,Exercise Normal Precautions,2024-05-28,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/marshall-islands-travel-advisory.html,MHL
 Martinique,1,Exercise Normal Precautions,2022-04-18,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/french-west-indies-travel-advisory.html,MTQ
-Mauritania,30,Other advisory code: 30,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/mauritania-travel-advisory.html,MRT
+Mauritania,30,Reconsider Travel - Contains Areas with Higher Security Risk,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/mauritania-travel-advisory.html,MRT
 Mauritius,1,Exercise Normal Precautions,2024-08-30,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/mauritius-travel-advisory.html,MUS
 Mayotte,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/france-travel-advisory.html,MYT
 Micronesia,1,Exercise Normal Precautions,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/micronesia-travel-advisory.html,FSM
-Moldova,30,Other advisory code: 30,2024-09-19,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/moldova-travel-advisory.html,MDA
+Moldova,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-09-19,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/moldova-travel-advisory.html,MDA
 Monaco,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/monaco-travel-advisory.html,MCO
 Mongolia,1,Exercise Normal Precautions,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/mongolia-travel-advisory.html,MNG
 Montenegro,1,Exercise Normal Precautions,2022-10-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/montenegro-travel-advisory.html,MNE
 Montserrat,1,Exercise Normal Precautions,2024-08-22,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/montserrat-travel-advisory.html,MSR
 Morocco,2,Exercise Increased Caution,2023-07-13,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/morocco-travel-advisory.html,MAR
-Mozambique,20,Other advisory code: 20,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/mozambique-travel-advisory.html,MOZ
+Mozambique,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/mozambique-travel-advisory.html,MOZ
 Burma,4,Do Not Travel,2024-06-06,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/burma-travel-advisory.html,MMR
 Namibia,2,Exercise Increased Caution,2023-11-27,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/namibia-travel-advisory.html,NAM
 Nauru,1,Exercise Normal Precautions,2023-07-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/nauru-travel-advisory.html,NRU
@@ -154,21 +154,21 @@ Netherlands,2,Exercise Increased Caution,2024-08-09,https://travel.state.gov/con
 New Caledonia,3,Reconsider Travel,2024-06-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/new-caledonia-travel-advisory.html,NCL
 New Zealand,1,Exercise Normal Precautions,2023-09-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/new-zealand-travel-advisory.html,NZL
 Nicaragua,3,Reconsider Travel,2024-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/nicaragua-travel-advisory.html,NIC
-Niger,30,Other advisory code: 30,2024-01-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/niger-travel-advisory.html,NER
-Nigeria,30,Other advisory code: 30,2023-09-20,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/nigeria-travel-advisory.html,NGA
+Niger,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-01-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/niger-travel-advisory.html,NER
+Nigeria,30,Reconsider Travel - Contains Areas with Higher Security Risk,2023-09-20,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/nigeria-travel-advisory.html,NGA
 Niue,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-kingdom-travel-advisory.html,NIU
 Norfolk Island,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/australia-travel-advisory.html,NFK
 North Korea,4,Do Not Travel,2023-07-24,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/north-korea-travel-advisory.html,PRK
 Northern Mariana Islands,1,Exercise Normal Precautions,, ,MNP
 Norway,1,Exercise Normal Precautions,2022-10-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/norway-travel-advisory.html,NOR
 Oman,2,Exercise Increased Caution,2024-11-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/oman-travel-advisory.html,OMN
-Pakistan,30,Other advisory code: 30,2024-09-10,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/pakistan-travel-advisory.html,PAK
+Pakistan,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-09-10,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/pakistan-travel-advisory.html,PAK
 Palau,1,Exercise Normal Precautions,2024-08-06,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/palau-travel-advisory.html,PLW
-Panama,20,Other advisory code: 20,2024-09-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/panama-travel-advisory.html,PAN
-Papua New Guinea,30,Other advisory code: 30,2024-01-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/papua-new-guinea-travel-advisory.html,PNG
-Paraguay,10,Other advisory code: 10,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/paraguay-travel-advisory.html,PRY
+Panama,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-09-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/panama-travel-advisory.html,PAN
+Papua New Guinea,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-01-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/papua-new-guinea-travel-advisory.html,PNG
+Paraguay,10,Exercise Normal Precautions - Contains Areas with Higher Security Risk,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/paraguay-travel-advisory.html,PRY
 Peru,2,Exercise Increased Caution,2023-11-15,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/peru-travel-advisory.html,PER
-Philippines,20,Other advisory code: 20,2022-10-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/philippines-travel-advisory.html,PHL
+Philippines,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2022-10-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/philippines-travel-advisory.html,PHL
 Pitcairn Islands,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-kingdom-travel-advisory.html,PCN
 Poland,1,Exercise Normal Precautions,2024-05-01,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/poland-travel-advisory.html,POL
 Portugal,1,Exercise Normal Precautions,2022-10-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/portugal-travel-advisory.html,PRT
@@ -176,7 +176,7 @@ Puerto Rico,1,Exercise Normal Precautions,, ,PRI
 Qatar,1,Exercise Normal Precautions,2023-07-13,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/qatar-travel-advisory.html,QAT
 Réunion,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/france-travel-advisory.html,REU
 Romania,1,Exercise Normal Precautions,2024-08-15,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/romania-travel-advisory.html,ROU
-Rwanda,30,Other advisory code: 30,2024-10-07,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/rwanda-travel-advisory.html,RWA
+Rwanda,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-10-07,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/rwanda-travel-advisory.html,RWA
 Saba,1,Exercise Normal Precautions,2024-08-19,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/saba-travel-advisory.html,BES
 Saint Barthelemy,1,Exercise Normal Precautions,2024-06-27,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/french-west-indies-travel-advisory.html,BLM
 Sint Eustatius,1,Exercise Normal Precautions,2024-08-19,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sint-eustatius-travel-advisory.html,BES
@@ -189,8 +189,8 @@ Saint Vincent and the Grenadines,1,Exercise Normal Precautions,2024-11-12,https:
 Samoa,1,Exercise Normal Precautions,2023-07-24,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/samoa-travel-advisory.html,WSM
 San Marino,2,Exercise Increased Caution,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/italy-travel-advisory.html,SMR
 Sao Tome and Principe,1,Exercise Normal Precautions,2024-09-25,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sao-tome-and-principe-travel-advisory.html,STP
-Saudi Arabia,20,Other advisory code: 20,2024-09-09,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/saudi-arabia-travel-advisory.html,SAU
-Senegal,10,Other advisory code: 10,2024-10-21,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/senegal-travel-advisory.html,SEN
+Saudi Arabia,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-09-09,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/saudi-arabia-travel-advisory.html,SAU
+Senegal,10,Exercise Normal Precautions - Contains Areas with Higher Security Risk,2024-10-21,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/senegal-travel-advisory.html,SEN
 Seychelles,1,Exercise Normal Precautions,2024-08-30,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/seychelles-travel-advisory.html,SYC
 Sierra Leone,2,Exercise Increased Caution,2024-09-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sierra-leone-travel-advisory.html,SLE
 Singapore,1,Exercise Normal Precautions,2023-07-24,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/singapore-travel-advisory.html,SGP
@@ -212,16 +212,16 @@ Eswatini,2,Exercise Increased Caution,2024-07-01,https://travel.state.gov/conten
 Sweden,1,Exercise Normal Precautions,2022-10-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/sweden-travel-advisory.html,SWE
 Switzerland,1,Exercise Normal Precautions,2022-10-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/switzerland-travel-advisory.html,CHE
 Syria,4,Do Not Travel,2023-07-13,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/syria-travel-advisory.html,SYR
-Tajikistan,20,Other advisory code: 20,2023-11-27,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tajikistan-travel-advisory.html,TJK
-Tanzania,20,Other advisory code: 20,2024-09-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tanzania-travel-advisory.html,TZA
-Thailand,10,Other advisory code: 10,2022-10-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/thailand-travel-advisory.html,THA
+Tajikistan,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-11-27,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tajikistan-travel-advisory.html,TJK
+Tanzania,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-09-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tanzania-travel-advisory.html,TZA
+Thailand,10,Exercise Normal Precautions - Contains Areas with Higher Security Risk,2022-10-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/thailand-travel-advisory.html,THA
 North Macedonia,1,Exercise Normal Precautions,2022-10-04,https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Macedonia.html,MKD
 Timor-Leste,2,Exercise Increased Caution,2022-10-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/timor-leste-travel-advisory.html,TLS
-Togo,20,Other advisory code: 20,2024-11-07,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/togo-travel-advisory.html,TGO
+Togo,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-11-07,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/togo-travel-advisory.html,TGO
 Tokelau,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tokelau-travel-advisory.html,TKL
 Tonga,1,Exercise Normal Precautions,2022-11-08,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tonga-travel-advisory.html,TON
 Trinidad and Tobago,3,Reconsider Travel,2024-07-02,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/trinidad-and-tobago-travel-advisory.html,TTO
-Tunisia,20,Other advisory code: 20,2024-10-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tunisia-travel-advisory.html,TUN
+Tunisia,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2024-10-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tunisia-travel-advisory.html,TUN
 Turkey,2,Exercise Increased Caution,2022-10-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/turkey-travel-advisory.html,TUR
 Turkmenistan,2,Exercise Increased Caution,2023-06-23,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/turkmenistan-travel-advisory.html,TKM
 Turks and Caicos Islands,2,Exercise Increased Caution,2023-07-17,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/turks-and-caicos-islands-travel-advisory.html,TCA
@@ -242,7 +242,7 @@ Yemen,4,Do Not Travel,2024-07-10,https://travel.state.gov/content/travel/en/trav
 Zambia,1,Exercise Normal Precautions,2022-10-05,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/zambia-travel-advisory.html,ZMB
 Zimbabwe,2,Exercise Increased Caution,2023-06-27,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/zimbabwe-travel-advisory.html,ZWE
 Hong Kong,2,Exercise Increased Caution,2024-04-12,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/hong-kong-travel-advisory.html,HKG
-Kosovo,20,Other advisory code: 20,2023-07-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kosovo-travel-advisory.html,UNK
+Kosovo,20,Exercise Increased Caution - Contains Areas with Higher Security Risk,2023-07-26,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kosovo-travel-advisory.html,UNK
 Taiwan,1,Exercise Normal Precautions,2024-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/taiwan-travel-advisory.html,TWN
 Serbia,2,Exercise Increased Caution,2022-10-04,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/serbia-travel-advisory.html,SRB
 Macau,3,Reconsider Travel,2024-04-12,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/macau-travel-advisory.html,MAC
@@ -287,4 +287,4 @@ Canada,1,Exercise Normal Precautions,2024-10-04,https://travel.state.gov/content
 United States,1,Exercise Normal Precautions,2018-11-01,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html/,USA
 Falkland Islands,1,Exercise Normal Precautions,2018-01-11,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-kingdom-travel-advisory.html,FLK
 Gaza Strip,4,Do Not Travel,2024-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/israel-west-bank-and-gaza-travel-advisory.html#:~:text=Do%20not%20travel%,PSE
-West Bank,30,Other advisory code: 30,2024-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/israel-west-bank-and-gaza-travel-advisory.html#:~:text=Do%20not%20travel%,PSE
+West Bank,30,Reconsider Travel - Contains Areas with Higher Security Risk,2024-07-31,https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/israel-west-bank-and-gaza-travel-advisory.html#:~:text=Do%20not%20travel%,PSE
