@@ -17,6 +17,14 @@ from country_intelligence_platform.processing.weather import process_weather
 from country_intelligence_platform.processing.world_bank import process_price_levels
 from country_intelligence_platform.processing.big_mac import process_big_mac_index
 
+from country_intelligence_platform.validation.expectations import (
+    validate_countries,
+    validate_weather,
+    validate_advisories,
+    validate_price_levels,
+    validate_big_mac_index,
+)
+
 
 def get_project_root() -> Path:
     return Path(__file__).resolve().parents[3]
@@ -60,6 +68,7 @@ def weather_raw() -> dg.MaterializeResult:
     countries_file = raw_dir / "countries.csv"
     output_file = raw_dir / "country_weather.csv"
     countries = pd.read_csv(countries_file)
+    countries = countries.dropna(subset=["country_code"])
     # Resume from countries already saved in a previous run.
     if output_file.exists():
         existing = pd.read_csv(output_file)
@@ -85,7 +94,8 @@ def weather_raw() -> dg.MaterializeResult:
         weather["country_code"] = country_code
         weather["country_name"] = country["name"]
         # Save after each country so completed work survives interruptions.
-        weather.to_csv(output_file, mode="a", header=not output_file.exists(), index=False,)
+        existing = pd.concat([existing, weather], ignore_index=True)
+        existing.to_csv(output_file, index=False)
 
         completed.add(country_code)
     final_data = pd.read_csv(output_file) if output_file.exists() else pd.DataFrame()
@@ -124,8 +134,8 @@ def big_mac_raw() -> dg.MaterializeResult:
 
 ### PROCESSED
 
-@dg.asset
-def countries_processed(countries_raw: None) -> dg.MaterializeResult:
+@dg.asset(deps=[countries_raw])
+def countries_processed() -> dg.MaterializeResult:
     """Clean and standardize raw country metadata."""
     project_root = get_project_root()
     raw_file = project_root / "data" / "raw" / "countries.csv"
@@ -222,7 +232,7 @@ def big_mac_processed() -> dg.MaterializeResult:
     output_file = processed_dir / "big_mac_processed.csv"
 
     big_mac = pd.read_csv(raw_file)
-    processed = process_price_levels(big_mac)
+    processed = process_big_mac_index(big_mac)
 
     processed_dir.mkdir(parents=True, exist_ok=True)
     processed.to_csv(output_file, index=False)
@@ -237,6 +247,80 @@ def big_mac_processed() -> dg.MaterializeResult:
         }
     )
 
+
+
+### VALIDATE
+# The general validation function
+def validate_processed_dataset(filename: str, validator, dataset_name: str,)\
+-> dg.MaterializeResult:
+    """Run Great Expectations validation on a processed dataset."""
+    input_file = get_project_root() / "data" / "processed" / filename
+    dataframe = pd.read_csv(input_file)
+    report = validator(dataframe)
+    metadata = {
+        "dataset": dataset_name,
+        "rows": len(dataframe),
+        "successful_expectations": report["successful_expectations"],
+        "total_expectations": report["total_expectations"],
+    }
+    if not report["success"]:
+        failed_expectations = [
+            result["expectation"]
+            for result in report["results"]
+            if not result["success"]
+        ]
+        raise dg.Failure(
+            description=(
+                f"Validation failed for {dataset_name}: "
+                f"{failed_expectations}"
+            ),
+            metadata=metadata,
+        )
+    return dg.MaterializeResult(metadata=metadata)
+
+@dg.asset(deps=[countries_processed])
+def countries_validated() -> dg.MaterializeResult:
+    return validate_processed_dataset(
+        "countries_processed.csv",
+        validate_countries,
+        "countries",
+    )
+
+
+@dg.asset(deps=[weather_processed])
+def weather_validated() -> dg.MaterializeResult:
+    return validate_processed_dataset(
+        "weather_processed.csv",
+        validate_weather,
+        "weather",
+    )
+
+
+@dg.asset(deps=[advisories_processed])
+def advisories_validated() -> dg.MaterializeResult:
+    return validate_processed_dataset(
+        "advisories_processed.csv",
+        validate_advisories,
+        "advisories",
+    )
+
+
+@dg.asset(deps=[world_bank_processed])
+def world_bank_validated() -> dg.MaterializeResult:
+    return validate_processed_dataset(
+        "world_bank_processed.csv",
+        validate_price_levels,
+        "world_bank",
+    )
+
+
+@dg.asset(deps=[big_mac_processed])
+def big_mac_validated() -> dg.MaterializeResult:
+    return validate_processed_dataset(
+        "big_mac_processed.csv",
+        validate_big_mac_index,
+        "big_mac",
+    )
 
 
 

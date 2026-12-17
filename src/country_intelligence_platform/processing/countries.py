@@ -18,6 +18,8 @@ def process_countries(countries):
         .str.strip()
         .str.upper()
     )
+    # Exclude records without a valid country identifier.
+    countries = countries.dropna(subset=["country_code"])
     # Clean country names and capitals.
     countries["name"] = countries["name"].astype("string").str.strip()
     countries["capital"] = countries["capital"].astype("string").str.strip()
