@@ -38,9 +38,9 @@ def load_model():
         else torch.float32
     )
     print(f"Loading {MODEL_NAME} on {_device}...")
-    _tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME, os.getenv(HF_TOKEN))
+    _tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME, token=os.getenv("HF_TOKEN"))
 
-    _model = AutoModelForCausalLM.from_pretrained(MODEL_NAME, torch_dtype=dtype,).to(_device)
+    _model = AutoModelForCausalLM.from_pretrained(MODEL_NAME, dtype=dtype,).to(_device)
     _model.eval()
 
     return _tokenizer, _model, _device
