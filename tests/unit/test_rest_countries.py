@@ -5,6 +5,7 @@ from country_intelligence_platform.ingestion.rest_countries import fetch_countri
 
 
 def test_fetch_countries(monkeypatch):
+    monkeypatch.setenv("REST_COUNTRIES_API_KEY", "test-key")
     mock_data = {
         "data": {
             "objects": [
