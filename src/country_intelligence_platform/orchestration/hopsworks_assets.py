@@ -1,5 +1,4 @@
 """Dagster assets that publish validated structured data to Hopsworks."""
-import json
 import pandas as pd
 import dagster as dg
 

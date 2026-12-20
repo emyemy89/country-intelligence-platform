@@ -16,6 +16,7 @@ from country_intelligence_platform.processing.countries import process_advisorie
 from country_intelligence_platform.processing.weather import process_weather
 from country_intelligence_platform.processing.world_bank import process_price_levels
 from country_intelligence_platform.processing.big_mac import process_big_mac_index
+from country_intelligence_platform.processing.embeddings import generate_embeddings
 
 from country_intelligence_platform.validation.expectations import (
     validate_countries,
@@ -320,6 +321,30 @@ def big_mac_validated() -> dg.MaterializeResult:
         "big_mac_processed.csv",
         validate_big_mac_index,
         "big_mac",
+    )
+
+
+@dg.asset
+def wikivoyage_embeddings_generated() -> dg.MaterializeResult:
+    """Generate embeddings for processed Wikivoyage chunks."""
+
+    project_root = get_project_root()
+    input_file = (project_root/ "data"/ "processed"/ "wikivoyage"/ "wikivoyage_chunks.jsonl")
+    output_file = (project_root/ "data"/ "processed"/ "wikivoyage"/ "wikivoyage_embeddings.jsonl")
+
+    if not input_file.exists():
+        raise dg.Failure(description=f"Wikivoyage chunks file not found: {input_file}")
+    output_file.parent.mkdir(parents=True, exist_ok=True)
+    generate_embeddings(input_file, output_file)
+    with output_file.open(encoding="utf-8") as file:
+        rows = sum(1 for line in file if line.strip())
+    return dg.MaterializeResult(
+        metadata={
+            "rows": rows,
+            "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+            "embedding_dimensions": 384,
+            "output_file": str(output_file),
+        }
     )
 
 
