@@ -1,11 +1,12 @@
 """Dagster assets that publish validated structured data to Hopsworks."""
-
+import json
 import pandas as pd
 import dagster as dg
 
 from country_intelligence_platform.hopsworks.client import get_feature_store
 from country_intelligence_platform.hopsworks.feature_groups import write_feature_group
 from country_intelligence_platform.hopsworks.feature_views import create_structured_feature_views
+from country_intelligence_platform.hopsworks.vector_indexes import upload_wikivoyage_embeddings
 from country_intelligence_platform.orchestration.assets import get_project_root
 
 
@@ -53,3 +54,35 @@ def big_mac_index_uploaded() -> dg.MaterializeResult:
 def structured_feature_views_created() -> dg.MaterializeResult:
     create_structured_feature_views(get_feature_store())
     return dg.MaterializeResult(metadata={"feature_views": ["country_climate_fv", "travel_advisories_fv"], "version": 1})
+
+
+@dg.asset(
+    deps=["wikivoyage_embeddings_generated"],
+    pool="hopsworks",
+)
+def wikivoyage_embeddings_uploaded():
+    """Upload Wikivoyage embeddings to Hopsworks."""
+
+    root = get_project_root()
+
+    input_file = (
+        root
+        / "data"
+        / "processed"
+        / "wikivoyage"
+        / "wikivoyage_embeddings.jsonl"
+    )
+
+    records = []
+
+    with input_file.open(encoding="utf-8") as file:
+        for line in file:
+            if line.strip():
+                records.append(json.loads(line))
+
+    dataframe = pd.DataFrame(records)
+
+    return upload_wikivoyage_embeddings(
+        get_feature_store(),
+        dataframe,
+    )
