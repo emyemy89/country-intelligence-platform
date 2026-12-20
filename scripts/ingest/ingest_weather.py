@@ -12,10 +12,13 @@ def main():
     countries_file = raw_dir / "countries.csv"
     output_file = raw_dir / "country_weather.csv"
     countries = pd.read_csv(countries_file)
+    countries = countries.dropna(subset=["country_code"])
     # Load previously collected weather data, if available.
     if output_file.exists():
         weather_data = pd.read_csv(output_file)
-        completed_countries = set(weather_data["country_code"].unique())
+        completed_countries = set(
+            weather_data["country_code"].dropna().astype(str)
+        )
         print(f"Already completed: {len(completed_countries)} countries")
     else:
         weather_data = pd.DataFrame()
