@@ -19,6 +19,16 @@ def _upload(filename: str, name: str, primary_key: list[str]) -> dg.MaterializeR
     )
     return dg.MaterializeResult(metadata=result)
 
+def _upload_embeddings(filename: str) -> dg.MaterializeResult:
+    """Upload Wikivoyage embeddings to Hopsworks."""
+    input_file = get_project_root() / "data" / "processed" / filename
+    dataframe = pd.read_json(input_file, lines=True)
+    result = upload_wikivoyage_embeddings(
+        get_feature_store(),
+        dataframe,
+    )
+    return dg.MaterializeResult(metadata=result)
+
 
 @dg.asset(deps=["countries_validated"], pool="hopsworks")
 def country_profiles_uploaded() -> dg.MaterializeResult:
@@ -60,29 +70,6 @@ def structured_feature_views_created() -> dg.MaterializeResult:
     deps=["wikivoyage_embeddings_generated"],
     pool="hopsworks",
 )
-def wikivoyage_embeddings_uploaded():
+def wikivoyage_embeddings_uploaded() -> dg.MaterializeResult:
     """Upload Wikivoyage embeddings to Hopsworks."""
-
-    root = get_project_root()
-
-    input_file = (
-        root
-        / "data"
-        / "processed"
-        / "wikivoyage"
-        / "wikivoyage_embeddings.jsonl"
-    )
-
-    records = []
-
-    with input_file.open(encoding="utf-8") as file:
-        for line in file:
-            if line.strip():
-                records.append(json.loads(line))
-
-    dataframe = pd.DataFrame(records)
-
-    return upload_wikivoyage_embeddings(
-        get_feature_store(),
-        dataframe,
-    )
+    return _upload_embeddings("wikivoyage/wikivoyage_embeddings.jsonl")
