@@ -87,7 +87,7 @@ def validate_weather(weather: pd.DataFrame) -> dict:
             column="avg_humidity", min_value=0, max_value=100
         ),
         gx.expectations.ExpectCompoundColumnsToBeUnique(
-            column_list=["country_name", "month"]
+            column_list=["country_code", "month"]
         ),
     ]
     return _run_validation(weather, "weather", expectations)
@@ -114,6 +114,9 @@ def validate_advisories(advisories: pd.DataFrame) -> dict:
         ),
         gx.expectations.ExpectColumnValuesToNotBeNull(
             column="advisory_url"
+        ),
+        gx.expectations.ExpectCompoundColumnsToBeUnique(
+            column_list=["country_code", "country_name"]
         ),
     ]
     return _run_validation(advisories, "advisories", expectations)
